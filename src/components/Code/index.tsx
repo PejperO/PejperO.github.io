@@ -2,145 +2,146 @@ import React from "react";
 import "./styles.css";
 import { useLang } from "../../hooks/useLang";
 
+// One array element, split after ":" and "|" and before "(", so on narrow screens these parts wrap as a whole
+const item = (text: string, comma = ",") => {
+    const parts = `"${text}"`.replace(/([:|]) | (?=\()/g, "$1\n").split("\n");
+
+    return (
+        <span className="code-item">
+            {parts.map((part, i) => (
+                <span>
+                    {i > 0 ? " " : ""}
+                    <span className={i > 0 ? "code-part" : ""}>
+                        <span className="string">{part}</span>
+                        {i === parts.length - 1 ? comma : ""}
+                    </span>
+                </span>
+            ))}
+        </span>
+    );
+};
+
 export const CodeSection = () => {
     const { translate } = useLang();
 
     return (
-        <div id="about" className="overflow-x-auto overflow-y-hidden z-10 custom-scrollbar">
-            <div className="whitespace-nowrap">
-                {" "}
-                <p>
-                    <span className="keyword">class</span>{" "}
-                    <span className="class-name">MikolajPolecki</span> {"{"}
-                </p>
-                <p>
-                    &nbsp;&nbsp;// <span>{translate("about-text")}</span>
-                </p>
-                <p>
-                    &nbsp;&nbsp;<span className="function">constructor</span>() {"{"}
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="property">{translate("this-name")}</span> ={" "}
+        <div id="about" className="code relative z-10">
+            <p className="code-line code-l0">
+                <span className="keyword">class</span>{" "}
+                <span className="class-name">MikolajPolecki</span> {"{"}
+            </p>
+            <p className="code-line code-l1 code-comment">
+                // <span>{translate("about-text")}</span>
+            </p>
+            <p className="code-line code-l1">
+                <span className="function">constructor</span>() {"{"}
+            </p>
+            <p className="code-line code-l2">
+                <span className="property">{translate("this-name")}</span> ={" "}
+                <span className="code-part">
                     <span className="string">"Mikołaj Polecki"</span>;
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="property">{translate("this-specialization")}</span> ={" "}
+                </span>
+            </p>
+            <p className="code-line code-l2">
+                <span className="property">{translate("this-specialization")}</span> ={" "}
+                <span className="code-part">
                     <span className="string">"IAM Developer"</span>;
-                </p>
-                <p>&nbsp;&nbsp;{"}"}</p>
-                <p>
-                    &nbsp;&nbsp;
-                    <span className="function">{translate("languages")}</span>
-                    () {"{"}
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;<span className="return">return</span> [
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"Java"</span>,
-                    <span className="string">"Python"</span>,
-                    <span className="string">"Kotlin"</span>,
-                    <span className="string">"C++"</span>,
-                    <span className="string">"C#"</span>,
-                    <span className="string">"JavaScript"</span>,
-                    <span className="string">"SQL"</span>,
-                    <span className="string">"HTML / CSS"</span>
-                </p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;];</p>
-                <p>&nbsp;&nbsp;{"}"}</p>
-                <p>
-                    &nbsp;&nbsp;
-                    <span className="function">{translate("skills")}</span>
-                    () {"{"}
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;<span className="return">return</span> [
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("skill1")}"</span>,
-                    <span className="string">"{translate("skill2")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("skill3")}"</span>,
-                    <span className="string">"{translate("skill4")}"</span>,
-                    <span className="string">"{translate("skill5")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("skill6")}"</span>,
-                    <span className="string">"{translate("skill7")}"</span>,
-                    <span className="string">"{translate("skill8")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("skill9")}"</span>,
-                    <span className="string">"{translate("skill10")}"</span>,
-                    <span className="string">"{translate("skill11")}"</span>,
-                    <span className="string">"{translate("skill12")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("skill13")}"</span>,
-                    <span className="string">"{translate("skill14")}"</span>,
-                    <span className="string">"{translate("skill15")}"</span>,
-                </p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;];</p>
-                <p>&nbsp;&nbsp;{"}"}</p>
-                <p>
-                    &nbsp;&nbsp;
-                    <span className="function">{translate("experience")}</span>
-                    () {"{"}
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;<span className="return">return</span> [
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("exp1")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("exp2")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("exp5")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("exp3")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("exp4")}"</span>,
-                </p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;];</p>
-                <p>&nbsp;&nbsp;{"}"}</p>
-                <p>
-                    &nbsp;&nbsp;
-                    <span className="function">{translate("education")}</span>
-                    () {"{"}
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;<span className="return">return</span> [
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("edu-text")}"</span>,
-                </p>
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    <span className="string">"{translate("degree")}"</span>
-                </p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;];</p>
-                <p>&nbsp;&nbsp;{"}"}</p>
-                <p>{"}"}</p>
-            </div>
+                </span>
+            </p>
+            <p className="code-line code-l1">{"}"}</p>
+            <p className="code-line code-l1">
+                <span className="function">{translate("languages")}</span>
+                () {"{"}
+            </p>
+            <p className="code-line code-l2">
+                <span className="return">return</span> [
+            </p>
+            <p className="code-line code-l3 code-row">
+                {item("Java")}
+                {item("Python")}
+                {item("Kotlin")}
+                {item("C++")}
+                {item("C#")}
+                {item("JavaScript")}
+                {item("SQL")}
+                {item("HTML / CSS", "")}
+            </p>
+            <p className="code-line code-l2">];</p>
+            <p className="code-line code-l1">{"}"}</p>
+            <p className="code-line code-l1">
+                <span className="function">{translate("skills")}</span>
+                () {"{"}
+            </p>
+            <p className="code-line code-l2">
+                <span className="return">return</span> [
+            </p>
+            <p className="code-line code-l3 code-row code-split">
+                {item(translate("skill1"))}
+                {item(translate("skill2"))}
+            </p>
+            <p className="code-line code-l3 code-row code-split">
+                {item(translate("skill3"))}
+                {item(translate("skill4"))}
+                {item(translate("skill5"))}
+            </p>
+            <p className="code-line code-l3 code-row code-split">
+                {item(translate("skill6"))}
+                {item(translate("skill7"))}
+                {item(translate("skill8"))}
+            </p>
+            <p className="code-line code-l3 code-row code-split">
+                {item(translate("skill9"))}
+                {item(translate("skill10"))}
+                {item(translate("skill11"))}
+                {item(translate("skill12"))}
+            </p>
+            <p className="code-line code-l3 code-row code-split">
+                {item(translate("skill13"))}
+                {item(translate("skill14"))}
+                {item(translate("skill15"))}
+            </p>
+            <p className="code-line code-l2">];</p>
+            <p className="code-line code-l1">{"}"}</p>
+            <p className="code-line code-l1">
+                <span className="function">{translate("experience")}</span>
+                () {"{"}
+            </p>
+            <p className="code-line code-l2">
+                <span className="return">return</span> [
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("exp1"))}
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("exp2"))}
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("exp5"))}
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("exp3"))}
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("exp4"))}
+            </p>
+            <p className="code-line code-l2">];</p>
+            <p className="code-line code-l1">{"}"}</p>
+            <p className="code-line code-l1">
+                <span className="function">{translate("education")}</span>
+                () {"{"}
+            </p>
+            <p className="code-line code-l2">
+                <span className="return">return</span> [
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("edu-text"))}
+            </p>
+            <p className="code-line code-l3">
+                {item(translate("degree"), "")}
+            </p>
+            <p className="code-line code-l2">];</p>
+            <p className="code-line code-l1">{"}"}</p>
+            <p className="code-line code-l0">{"}"}</p>
         </div>
     );
 };

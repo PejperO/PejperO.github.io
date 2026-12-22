@@ -60,21 +60,3 @@ a:hover{
     color: #fff;
     text-decoration: underline;
 }
-
-.custom-scrollbar {
-    scrollbar-width: thin; /* Firefox */
-    scrollbar-color: #464646 transparent; /* Firefox */
-
-    /* Chrome, Edge, Safari */
-    &::-webkit-scrollbar {
-        width: 4px;
-        background: transparent;
-    }
-    &::-webkit-scrollbar-thumb {
-        background: #464646;
-        border-radius: 2px;
-    }
-    &::-webkit-scrollbar-track {
-        background: transparent;
-    }
-}

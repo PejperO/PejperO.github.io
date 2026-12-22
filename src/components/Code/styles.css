@@ -22,3 +22,98 @@
 .return {
     color: #c586c0; /* Fioletowy dla "return" */
 }
+
+/*
+    Każda linia kodu ma numer po lewej (licznik CSS). Za długa linia zawija się jak w edytorze:
+    z wcięciem i bez nowego numeru.
+    --level: poziom wcięcia kodu, --hang: dodatkowe wcięcie zawiniętego tekstu
+*/
+.code {
+    --gap: 2rem;
+    --tab: 2ch;
+    counter-reset: code-line;
+    overflow-wrap: anywhere;
+}
+
+.code-line {
+    --hang: 2ch;
+    position: relative;
+    counter-increment: code-line;
+    padding-left: calc(2ch + var(--gap) + var(--level) * var(--tab) + var(--hang));
+    text-indent: calc(-1 * var(--hang));
+}
+
+.code-line::before {
+    content: counter(code-line, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    text-indent: 0;
+    color: #9ca3af;
+}
+
+.code-l0 { --level: 0; }
+.code-l1 { --level: 1; }
+.code-l2 { --level: 2; }
+.code-l3 { --level: 3; --hang: 1ch; }
+.code-comment { --hang: 3ch; }
+
+/* Kilka elementów tablicy w jednej linii */
+.code-row { --hang: 0ch; }
+
+/* Fragmenty, które przechodzą do nowej linii w całości */
+.code-row .code-item,
+.code-part {
+    display: inline-block;
+    text-indent: 0;
+}
+
+/* Wąski ekran: każda umiejętność w osobnej linii z własnym numerem */
+@media (max-width: 1023.98px) {
+    .code-split {
+        counter-increment: none;
+        padding-left: 0;
+    }
+
+    .code-split::before {
+        content: none;
+    }
+
+    .code-split .code-item {
+        --hang: 1ch;
+        position: relative;
+        display: block;
+        counter-increment: code-line;
+        padding-left: calc(2ch + var(--gap) + var(--level) * var(--tab) + var(--hang));
+        text-indent: calc(-1 * var(--hang));
+    }
+
+    .code-split .code-item::before {
+        content: counter(code-line, decimal-leading-zero);
+        position: absolute;
+        left: 0;
+        text-indent: 0;
+        color: #9ca3af;
+    }
+}
+
+/* Telefon: ciaśniejsze odstępy i font dopasowany do szerokości ekranu */
+@media (max-width: 639.98px) {
+    .code {
+        --gap: 1.5rem;
+        --tab: 1.5ch;
+        font-size: clamp(14px, 3.9vw, 16px);
+    }
+}
+
+/* Laptop: font maleje tylko tyle, by najdłuższa linia (85 znaków razem z numerem, każdy 0.6em) zmieściła się w całości */
+@media (min-width: 1024px) {
+    .code {
+        font-size: min(1rem, (80vw - 10px - 2rem) / 52);
+    }
+}
+
+@media (min-width: 1280px) {
+    .code {
+        font-size: min(1.25rem, (80vw - 50px - 2rem) / 52);
+    }
+}
