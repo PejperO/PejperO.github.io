@@ -14,7 +14,7 @@ export default function Home() {
 
     return (
         <div className="relative flex flex-col justify-center mx-4 md:w-4/5 md:mx-auto">
-            <CenterText intro={translate("intro")} hello={translate("hello")} />
+            <CenterText intro={translate("intro")} hello={translate("hello")} role={translate("specialization")} />
             <ScrollLine className="h-full" />
             <AboutSection />
         </div>

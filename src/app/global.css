@@ -14,7 +14,7 @@ body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 
-    background: #2d2d2d; /* Kolor ciemnego betonu */
+    background: #1e1e1e; /* Tło jak w ciemnym motywie VS Code */
     cursor: none; /* Ukrywamy standardowy kursor */
     font-family: "Courier Prime", "Courier New", monospace;
     color: #ffffff;

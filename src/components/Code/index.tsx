@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useNavigate } from "react";
+import { HOMEPAGE_BRANCH } from "../../config";
 import "./styles.css";
 import { useLang } from "../../hooks/useLang";
 
@@ -23,6 +24,14 @@ const item = (text: string, comma = ",") => {
 
 export const CodeSection = () => {
     const { translate } = useLang();
+    const navigate = useNavigate();
+
+    // Same as in the menu: no page reload, so the chosen language stays
+    const openContact = (e: MouseEvent) => {
+        e.preventDefault();
+        navigate(HOMEPAGE_BRANCH + "/contact");
+        window.scroll({ top: 0, behavior: "smooth" });
+    };
 
     return (
         <div id="about" className="code relative z-10">
@@ -142,6 +151,15 @@ export const CodeSection = () => {
             <p className="code-line code-l2">];</p>
             <p className="code-line code-l1">{"}"}</p>
             <p className="code-line code-l0">{"}"}</p>
+            <p className="code-line code-l0">&nbsp;</p>
+            <p className="code-line code-l0">
+                <span className="keyword">new</span>{" "}
+                <span className="class-name">MikolajPolecki</span>().
+                <a href={HOMEPAGE_BRANCH + "/contact"} onClick={openContact} className="function underline">
+                    {translate("contact-method")}
+                </a>
+                ();
+            </p>
         </div>
     );
 };
