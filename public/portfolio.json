@@ -50,7 +50,7 @@
             "link": "https://github.com/PejperO/Random-Excuse-API"
         },
         {
-            "title": "Votin App",
+            "title": "Voting App",
             "img": "/public/assets/projects/Voting-app.png",
             "overview": [
                 "A simple full‑stack voting service with a Java (Spring Boot) backend and a JavaScript frontend — manage candidates, voters, and votes via a REST API, using an embedded H2 database and a CRUD interface."
@@ -290,7 +290,7 @@
             "link": "https://github.com/PejperO/Random-Excuse-API"
         },
         {
-            "title": "Votin App",
+            "title": "Voting App",
             "img": "/public/assets/projects/Voting-app.png",
             "overview": [
                 "Prosty pełnostackowy system do głosowania z backendem w Javie (Spring Boot) i frontendem w JavaScripcie — umożliwia zarządzanie kandydatami, wyborcami i głosami poprzez REST API, korzystając z wbudowanej bazy H2 oraz interfejsu CRUD."

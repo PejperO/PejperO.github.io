@@ -8,7 +8,7 @@
 
         "about-text": "A hardworking programmer with passion",
         "specialization": "IAM Developer",
-        "footer-text": "© 2025 Mikołaj (<a href='https://github.com/PejperO' target='_blank'>@PejperO</a>) & Emanuel (<a href='https://github.com/Emsa001' target='_blank'>@Emsa001</a>). Released under the MIT License.",
+        "footer-text": "© 2025–2026 Mikołaj (<a href='https://github.com/PejperO' target='_blank'>@PejperO</a>) & Emanuel (<a href='https://github.com/Emsa001' target='_blank'>@Emsa001</a>). Code under the MIT License.",
         "this-name": "this.name",
         "this-specialization": "this.specialization",
         "languages": "languages",
@@ -89,7 +89,7 @@
 
         "about-text": "Pracowity programista z Pasją",
         "specialization": "Programista IAM",
-        "footer-text": "© 2025 Mikołaj (<a href='https://github.com/PejperO' target='_blank'>@PejperO</a>) i Emanuel (<a href='https://github.com/Emsa001' target='_blank'>@Emsa001</a>). Wydane na licencji MIT.",
+        "footer-text": "© 2025–2026 Mikołaj (<a href='https://github.com/PejperO' target='_blank'>@PejperO</a>) i Emanuel (<a href='https://github.com/Emsa001' target='_blank'>@Emsa001</a>). Kod na licencji MIT.",
         "this-name": "this.imie",
         "this-specialization": "this.specjalizacja",
         "languages": "jezyki",
@@ -98,11 +98,11 @@
         "experience": "doswiadczenie",
         "edu-text": "2021-2025 : Polsko-Japońska Akademia Technik Komputerowych",
         "degree": "Tytuł inżynierski (inż.)",
-        "exp1": "08.2020 – PRESENT : Programista Freelancer",
-        "exp2": "01.2026 – PRESENT : IAM Developer | Integrity Partners",
+        "exp1": "08.2020 – OBECNIE : Programista Freelancer",
+        "exp2": "01.2026 – OBECNIE : IAM Developer | Integrity Partners",
         "exp3": "06.2024 – 08.2025 : Trener Programowania | Giganci Programowania",
         "exp4": "09.2020 – 06.2024 : IT Support | Liceum Pawła z Tarsu",
-        "exp5": "05.2026 – PRESENT : Nauczyciel Programowania | Kodland",
+        "exp5": "05.2026 – OBECNIE : Nauczyciel Programowania | Kodland",
         "skill1": "SailPoint IdentityIQ / ISC",
         "skill2": "Cykl życia tożsamości (Joiner-Mover-Leaver)",
         "skill3": "RBAC i modele dostępu",
@@ -154,7 +154,7 @@
 
         "portfolio": {
             "title": "Prace",
-            "hello": "Wszystkie prace, zrobione dla zabawy, są na moim <a class='text-blue-500 font-bold text-3xl' href='https://github.com/PejperO' target'_blank'>GitHub</a>",
+            "hello": "Wszystkie prace, zrobione dla zabawy, są na moim <a class='text-blue-500 font-bold text-3xl' href='https://github.com/PejperO' target='_blank'>GitHub</a>",
             "intro": "To są moje ulubione:",
             "overview": "Opis",
             "view": "Zobacz projekt",
