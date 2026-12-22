@@ -43,11 +43,11 @@ You can either:
 
 - Use the provided script:
 `./DevMode.sh`
->This script builds a Docker image and starts the development server (`npm run dev`) inside a Docker container.
+>This script builds a Docker image and starts the development server (`npm start`) inside a Docker container.
 
 - Or run manually without Docker:
 ```bash
-npm run dev
+npm start
 ```
 
 ### Build the Project

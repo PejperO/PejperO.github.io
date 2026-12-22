@@ -90,7 +90,7 @@ export default {
                 })
         ),
         new CopyWebpackPlugin({
-            patterns: [{ from: "public", to: "public" }],
+            patterns: [{ from: "public", to: "public", globOptions: { ignore: ["**/.DS_Store"] } }],
         }),
         new webpack.DefinePlugin(envKeys),
     ],

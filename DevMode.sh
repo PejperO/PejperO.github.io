@@ -15,6 +15,6 @@ docker run --rm -i \
   -w /app \
   -p 3000:3000 \
   $IMAGE_NAME \
-  sh -c "npm install && npm run dev"
+  sh -c "npm install && npm start"
 
 read -p "🔒 Press Enter to close this window..."
