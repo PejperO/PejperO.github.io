@@ -22,7 +22,7 @@ export const ParticlesBackground = () => {
                     },
                 },
                 color: {
-                    value: "#ffffff",
+                    value: "#999999",
                 },
                 shape: {
                     type: "circle",
@@ -57,7 +57,7 @@ export const ParticlesBackground = () => {
                 line_linked: {
                     enable: true,
                     distance: 150,
-                    color: "#ffffff",
+                    color: "#999999",
                     opacity: 0.4,
                     width: 1,
                 },

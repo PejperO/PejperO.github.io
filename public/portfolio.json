@@ -78,7 +78,7 @@
             "img": "/public/assets/projects/poker.png",
             "overview": [
                 "An Android app built with Kotlin for calculating and managing poker players' balances. Features include player management, rebuy tracking, and modern UI design.",
-                "The IOS version in Swift is in the testing phase and will be available soon."
+                "There is also an iOS version written in Swift, available on the iOS branch of the repository."
             ],
             "features": [
                 { "title": "Add new players with their names." },
@@ -318,7 +318,8 @@
             "subtitle": "",
             "img": "/public/assets/projects/poker.png",
             "overview": [
-                "Ta aplikacja Poker Calculator to oparta na Kotlinie aplikacja na Androida zaprojektowana do obliczania i zarządzania saldami graczy pokerowych. Posiada prosty interfejs do dodawania graczy i śledzenia ich wyników, w tym obsługi rebuyów."
+                "Ta aplikacja Poker Calculator to oparta na Kotlinie aplikacja na Androida zaprojektowana do obliczania i zarządzania saldami graczy pokerowych. Posiada prosty interfejs do dodawania graczy i śledzenia ich wyników, w tym obsługi rebuyów.",
+                "Jest też wersja na iOS napisana w Swifcie, dostępna w repozytorium na branchu iOS."
             ],
             "features": [
                 { "title": "Dodaj nowych graczy z ich nazwami." },

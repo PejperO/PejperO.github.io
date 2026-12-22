@@ -30,7 +30,8 @@ export default function Offer() {
     const offer = translate("offer");
 
     return (
-        <div className="relative flex flex-col justify-center px-4 md:w-4/5 md:px-0 mx-auto h-full">
+        // Text above the particles, pointer-events-none lets them still react to the mouse
+        <div className="relative z-10 pointer-events-none flex flex-col justify-center px-4 md:w-4/5 md:px-0 mx-auto h-full">
             <div>
                 <span
                     className="text-2xl lg:text-4xl"

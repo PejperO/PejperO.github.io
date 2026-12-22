@@ -29,7 +29,7 @@ export default function Contact() {
         <div className="relative flex flex-col justify-center px-4 md:w-4/5 md:px-0 mx-auto h-full">
             <div>
                 <span
-                    className="text-2xl lg:text-4xl"
+                    className="relative z-10 pointer-events-none text-2xl lg:text-4xl"
                     dangerouslySetInnerHTML={{ __html: translate("contact").hello }}
                 />
                 <div className="md:text-lg lg:text-2xl mt-4">
@@ -50,8 +50,8 @@ export default function Contact() {
                     />
                     <SocialLink
                         icon={FaEnvelope}
-                        text="Email - polecki.mikolaj@gmail.com"
-                        link="mailto:polecki.mikolaj@gmail.com"
+                        text="Email - mikolaj@pejpero.com"
+                        link="mailto:mikolaj@pejpero.com"
                     />
                 </div>
             </div>

@@ -5,7 +5,7 @@ export const Footer = () => {
     const { translate } = useLang();
 
     return (
-        <div className="flex flex-col items-center justify-center gap-1 text-sm text-center text-gray-400 p-1">
+        <div className="relative z-10 flex flex-col items-center justify-center gap-1 text-sm text-center text-gray-400 p-1">
             <span dangerouslySetInnerHTML={{ __html: translate("footer-text")}} />
             <span className="text-xs">PejperO Mikołaj Polecki</span>
         </div>
