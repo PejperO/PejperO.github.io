@@ -29,7 +29,8 @@ export const CodeSection = () => {
     // Same as in the menu: no page reload, so the chosen language stays
     const openContact = (e: MouseEvent) => {
         e.preventDefault();
-        navigate(HOMEPAGE_BRANCH + "/contact");
+        const href = HOMEPAGE_BRANCH + "/contact";
+        if (href !== window.location.pathname) navigate(href);
         window.scroll({ top: 0, behavior: "smooth" });
     };
 

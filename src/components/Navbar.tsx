@@ -22,7 +22,7 @@ export const NavBar = () => {
         e.preventDefault();
         const target = e.currentTarget as HTMLElement | null;
         const href = target?.getAttribute("href") || "#";
-        navigate(href);
+        if (href !== window.location.pathname) navigate(href);
         window.scroll({ top: 0, behavior: "smooth" });
         closeMenu();
     };
@@ -42,7 +42,7 @@ export const NavBar = () => {
                     flex-col md:flex-row gap-8 ml-auto items-start md:items-center md:flex
                     ${
                         isOpen
-                            ? "flex absolute pt-96 left-0 w-full p-6 bg-gray-400 bg-clip-padding backdrop-filter backdrop-blur-sm bg-opacity-10"
+                            ? "flex max-md:absolute max-md:pt-96 max-md:left-0 max-md:w-full max-md:p-6 max-md:bg-gray-400 max-md:bg-clip-padding max-md:backdrop-filter max-md:backdrop-blur-sm max-md:bg-opacity-10"
                             : "hidden"
                     }
                     md:static md:w-auto md:ml-auto

@@ -11,6 +11,10 @@ export const ParticlesBackground = () => {
             return;
         }
 
+        // Every page change starts a new animation, so stop the previous one, otherwise they pile up and slow the page down
+        ((window as any).pJSDom || []).forEach(({ pJS }: any) => pJS.fn.vendors.destroypJS());
+        (window as any).pJSDom = [];
+
         // Kod Particles.js
         particlesJS("particles-js", {
             particles: {

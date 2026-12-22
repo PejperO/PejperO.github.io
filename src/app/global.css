@@ -37,6 +37,8 @@ a:hover{
 
 .custom-cursor {
     position: absolute;
+    top: -20px; /* Poza ekranem, dopóki myszka się nie ruszy */
+    left: -20px;
     width: 10px; /* Rozmiar kropki */
     height: 10px;
     background-color: #ffffff; /* Kolor kropki */
@@ -45,6 +47,13 @@ a:hover{
     transform: translate(-50%, -50%);
     z-index: 1000;
     box-shadow: 0 0 10px rgba(255, 255, 255, 0.8); /* Poświata */
+}
+
+/* Ekran dotykowy nie ma kursora, więc kropka tylko by na nim wisiała */
+@media (hover: none) {
+    .custom-cursor {
+        display: none;
+    }
 }
 
 #particles-js {

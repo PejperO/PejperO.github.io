@@ -14,6 +14,15 @@ import { Cursor } from "../components/Cursor";
 
 import { useTheme } from "../hooks/useTheme";
 
+const routes = ["/", "/portfolio", "/offer", "/contact"];
+
+// Typo or old link: fix the address (/Offer/ -> /offer), or go to the home page instead of showing an empty one
+const path = window.location.pathname.slice(HOMEPAGE_BRANCH.length).replace(/(\.html)?\/*$/i, "").toLowerCase() || "/";
+const route = HOMEPAGE_BRANCH + (routes.includes(path) ? path : "/");
+if (route !== window.location.pathname) {
+    window.history.replaceState(null, "", route + window.location.search + window.location.hash);
+}
+
 export default function Root() {
     useTheme();
 
