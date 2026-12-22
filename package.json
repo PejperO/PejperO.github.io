@@ -10,7 +10,7 @@
         "deploy": "gh-pages -d dist -b page",
         "docker-deploy": "docker build --ssh default -t pejpero-portfolio .",
         "start": "webpack serve",
-        "build": "webpack --mode production; rm dist/public/index.html; mv dist/public/*.html dist"
+        "build": "webpack --mode production; rm dist/public/index.html; mv dist/public/*.html dist/public/robots.txt dist/public/sitemap.xml dist"
     },
     "author": "",
     "license": "ISC",

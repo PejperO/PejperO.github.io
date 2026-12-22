@@ -4,6 +4,7 @@ import { IconType } from "react-icons";
 import { FaEnvelope, FaFacebook, FaLinkedin, FaGithub } from "react-icons/fa";
 import { Icon } from "../../components/Icon";
 import { useLang } from "../../hooks/useLang";
+import { usePageTitle } from "../../hooks/usePageTitle";
 
 const SocialLink = ({ icon, text, link }: { icon: IconType; text: string; link: string }) => {
     return (
@@ -22,6 +23,7 @@ const SocialLink = ({ icon, text, link }: { icon: IconType; text: string; link: 
 
 export default function Contact() {
     const { translate } = useLang();
+    usePageTitle(translate("contact").title);
 
     return (
         <div className="relative flex flex-col justify-center px-4 md:w-4/5 md:px-0 mx-auto h-full">

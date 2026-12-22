@@ -13,6 +13,42 @@ const envKeys = Object.keys(process.env)
         return env;
     }, {});
 
+// Each page gets its own HTML file, so GitHub Pages serves e.g. /offer (from offer.html) with status 200
+const pages = [
+    {
+        file: "index.html",
+        url: "https://pejpero.com/",
+        title: "PejperO - Mikołaj Polecki",
+        ogTitle: "Mikołaj Polecki – IAM Developer",
+        description:
+            "Portfolio of Mikołaj Polecki, an IAM Developer working with SailPoint. I also build backends, web and mobile apps, and teach programming.",
+    },
+    {
+        file: "portfolio.html",
+        url: "https://pejpero.com/portfolio",
+        title: "Portfolio | PejperO - Mikołaj Polecki",
+        ogTitle: "Portfolio | Mikołaj Polecki – IAM Developer",
+        description:
+            "Selected projects by Mikołaj Polecki: web and mobile apps, games, APIs, machine learning and a website for an architecture studio.",
+    },
+    {
+        file: "offer.html",
+        url: "https://pejpero.com/offer",
+        title: "Offer | PejperO - Mikołaj Polecki",
+        ogTitle: "Offer | Mikołaj Polecki – IAM Developer",
+        description:
+            "What I can do for you: IAM and SailPoint, backend and APIs, web and mobile apps, automation, and fixing existing projects.",
+    },
+    {
+        file: "contact.html",
+        url: "https://pejpero.com/contact",
+        title: "Contact | PejperO - Mikołaj Polecki",
+        ogTitle: "Contact | Mikołaj Polecki – IAM Developer",
+        description:
+            "Get in touch with Mikołaj Polecki, IAM Developer and programmer: LinkedIn, Facebook, GitHub or email.",
+    },
+];
+
 export default {
     mode: "development",
     entry: "./react/index.ts",
@@ -44,10 +80,15 @@ export default {
         ],
     },
     plugins: [
-        new HtmlWebpackPlugin({
-            template: "./public/index.html",
-            favicon: "./public/favicon.ico",
-        }),
+        ...pages.map(
+            (page) =>
+                new HtmlWebpackPlugin({
+                    template: "./public/index.html",
+                    favicon: "./public/favicon.ico",
+                    filename: page.file,
+                    page,
+                })
+        ),
         new CopyWebpackPlugin({
             patterns: [{ from: "public", to: "public" }],
         }),

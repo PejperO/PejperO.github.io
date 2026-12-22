@@ -4,6 +4,7 @@ import { CenterText } from "../../components/CenterText";
 import { FaAngleRight } from "react-icons/fa";
 import { Icon } from "../../components/Icon";
 import { useLang } from "../../hooks/useLang";
+import { usePageTitle } from "../../hooks/usePageTitle";
 
 const OfferList = ({ text, details }: { text: string; details: string }) => {
     return (
@@ -24,6 +25,7 @@ const OfferList = ({ text, details }: { text: string; details: string }) => {
 
 export default function Offer() {
     const { translate } = useLang();
+    usePageTitle(translate("offer").title);
 
     const offer = translate("offer");
 

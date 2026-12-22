@@ -5,9 +5,11 @@ import { CenterText } from "../../components/CenterText";
 import { Projects } from "../../components/Projects";
 
 import { useLang } from "../../hooks/useLang";
+import { usePageTitle } from "../../hooks/usePageTitle";
 
 export default function Portfolio() {
     const { translate } = useLang();
+    usePageTitle(translate("portfolio").title);
 
     const portfolio = translate("portfolio");
 

@@ -3,21 +3,21 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>PejperO - Mikołaj Polecki</title>
+        <title><%= htmlWebpackPlugin.options.page.title %></title>
         <meta
             name="description"
-            content="Portfolio of Mikołaj Polecki, an IAM Developer working with SailPoint. I also build backends, web and mobile apps, and teach programming."
+            content="<%= htmlWebpackPlugin.options.page.description %>"
         />
-        <link rel="canonical" href="https://pejpero.com/" />
+        <link rel="canonical" href="<%= htmlWebpackPlugin.options.page.url %>" />
 
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="PejperO" />
         <meta property="og:locale" content="en_US" />
-        <meta property="og:url" content="https://pejpero.com/" />
-        <meta property="og:title" content="Mikołaj Polecki – IAM Developer" />
+        <meta property="og:url" content="<%= htmlWebpackPlugin.options.page.url %>" />
+        <meta property="og:title" content="<%= htmlWebpackPlugin.options.page.ogTitle %>" />
         <meta
             property="og:description"
-            content="Portfolio of Mikołaj Polecki, an IAM Developer working with SailPoint. I also build backends, web and mobile apps, and teach programming."
+            content="<%= htmlWebpackPlugin.options.page.description %>"
         />
         <meta property="og:image" content="https://pejpero.com/public/assets/images/og-image.png" />
         <meta property="og:image:width" content="1200" />
