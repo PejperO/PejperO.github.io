@@ -1,6 +1,104 @@
 {
     "en": [
         {
+            "title": "Website and Logo Design for an Architecture Studio",
+            "img": "/public/assets/projects/applus_main_trimmed.webp",
+            "overview": [
+                "A minimalist and elegant portfolio website designed for a solo architectural studio. It showcases commercial and residential interiors, as well as architectural building designs, in a clear and modern layout.",
+                "The site focuses on visual clarity, aesthetics, and easy access to information about services, projects, and the architect."
+            ],
+            "features": [
+                { "title": "Project portfolio:", "description": "Galleries of completed interior and building designs, with dedicated pages for each project." },
+                {
+                    "title": "Service overview:",
+                    "description": "Detailed description of the studio’s offerings – from private interiors to full architectural projects."
+                },
+                {
+                    "title": "About the architect:",
+                    "description": "“About Me” section with background, experience, and design philosophy."
+                },
+                {
+                    "title": "Contact:",
+                    "description": "Direct contact information for easy communication and collaboration."
+                },
+                {
+                    "title": "Modern technologies:",
+                    "description": "Built with React + TypeScript, using Vite, Tailwind CSS, and React Router for speed, lightness, and full responsiveness."
+                }
+            ],
+            "link": "https://applus.pl"
+        },
+        {
+            "title": "Chess App with Local Network Play",
+            "img": "/public/assets/projects/Chess2D.png",
+            "subtitle": "Project for Engineering Degree (B.Eng.)",
+            "overview": [
+                "This project focuses on developing a chess application in Java with a graphical interface. It supports local and networked gameplay (localhost), game analysis, and saving/loading games from a database. Inspired by platforms like Chess.com and Lichess.org, the prototype showcases Java's capabilities in implementing fundamental features such as game resetting, board flipping, and analysis."
+            ],
+            "features": []
+        },
+        {
+            "title": "Voting App",
+            "img": "/public/assets/projects/Voting-app.png",
+            "overview": [
+                "A simple full‑stack voting service with a Java (Spring Boot) backend and a JavaScript frontend — manage candidates, voters, and votes via a REST API, using an embedded H2 database and a CRUD interface."
+            ],
+            "features": [],
+            "link": "https://github.com/PejperO/Voting_app"
+        },
+        {
+            "title": "Deep Learning and Advanced Models",
+            "subtitle": "",
+            "img": "/public/assets/projects/python.png",
+            "overview": [
+                "These projects focus on applying deep learning techniques to complex problems using modern neural network architectures:"
+            ],
+            "features": [
+                {
+                    "title": "Currency Exchange Rate Prediction with LSTM:",
+                    "description": "Using LSTM networks to predict the EUR/PLN exchange rate based on historical data, emphasizing next-day opening rate predictions.",
+                    "link": "https://github.com/PejperO/EUR_to_PLN_Exchange_Rate_Prediction"
+                },
+                {
+                    "title": "Image Classification with CNN",
+                    "description": "Leveraging convolutional neural networks (CNNs) to classify CIFAR-10 images, optimizing architecture for accuracy.",
+                    "link": "https://github.com/PejperO/CIFAR-10_Image_Classification"
+                },
+                {
+                    "title": "Regression and Classification with Neural Networks:",
+                    "description": "Comparative analysis using custom-built and Keras-based networks to tackle regression and classification tasks.",
+                    "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
+                }
+            ]
+        },
+        {
+            "title": "Poker Calculator (Educational Project)",
+            "disclamer": "This project is for educational purposes only and does not encourage gambling.",
+            "subtitle": "",
+            "img": "/public/assets/projects/poker.png",
+            "overview": [
+                "An Android app built with Kotlin for calculating and managing poker players' balances. Features include player management, rebuy tracking, and modern UI design.",
+                "There is also an iOS version written in Swift, available on the iOS branch of the repository."
+            ],
+            "features": [
+                { "title": "Add new players with their names." },
+                { "title": "Automatically set the starting balance and rebuy to 0." },
+                { "title": "Calculate the player's final balance, taking into account the rebuy." },
+                { "title": "Display player information in a RecyclerView." },
+                { "title": "Modern and responsive user interface design." }
+            ],
+            "link": "https://github.com/PejperO/PokerCalculator"
+        },
+        {
+            "title": "Random Excuse API",
+            "img": "/public/assets/projects/Random-excuse-API.png",
+            "overview": [
+                "A lightweight full‑stack application demonstrating Spring Boot, RESTful API design, and vanilla JavaScript integration. It features an embedded H2 database for storing categorized excuses, endpoints for random or filtered retrieval, and a simple front‑end UI. Ideal as a hands‑on project to master core Java and web development concepts."
+            ],
+            "features": [],
+            "link": "https://github.com/PejperO/Random-Excuse-API"
+        },
+        {
             "title": "Minecraft Roguelike",
             "img": "/public/assets/projects/minecraft-roguelike.png",
             "overview": [
@@ -32,33 +130,6 @@
             "link": "https://github.com/PejperO/Minecraft-Roguelike"
         },
         {
-            "title": "Chess App with Local Network Play",
-            "img": "/public/assets/projects/Chess2D.png",
-            "subtitle": "Project for Engineering Degree (B.Eng.)",
-            "overview": [
-                "This project focuses on developing a chess application in Java with a graphical interface. It supports local and networked gameplay (localhost), game analysis, and saving/loading games from a database. Inspired by platforms like Chess.com and Lichess.org, the prototype showcases Java's capabilities in implementing fundamental features such as game resetting, board flipping, and analysis."
-            ],
-            "features": []
-        },
-        {
-            "title": "Random Excuse API",
-            "img": "/public/assets/projects/Random-excuse-API.png",
-            "overview": [
-                "A lightweight full‑stack application demonstrating Spring Boot, RESTful API design, and vanilla JavaScript integration. It features an embedded H2 database for storing categorized excuses, endpoints for random or filtered retrieval, and a simple front‑end UI. Ideal as a hands‑on project to master core Java and web development concepts."
-            ],
-            "features": [],
-            "link": "https://github.com/PejperO/Random-Excuse-API"
-        },
-        {
-            "title": "Votin App",
-            "img": "/public/assets/projects/Voting-app.png",
-            "overview": [
-                "A simple full‑stack voting service with a Java (Spring Boot) backend and a JavaScript frontend — manage candidates, voters, and votes via a REST API, using an embedded H2 database and a CRUD interface."
-            ],
-            "features": [],
-            "link": "https://github.com/PejperO/Voting_app"
-        },
-        {
             "title": "Staff Data Manager",
             "img": "/public/assets/projects/StaffDataManager.png",
             "overview": [
@@ -66,64 +137,6 @@
             ],
             "features": [],
             "link": "https://github.com/PejperO/StaffDataManager"
-        },
-        {
-            "title": "Pizzeria Manager",
-            "overview": [
-                "A comprehensive system for managing pizzerias, covering menu management, ingredient tracking, staff scheduling, customer orders, and real-time order tracking."
-            ],
-            "features": [
-                {
-                    "title": "Menu Management:",
-                    "description": "Create, update, and organize restaurant menu items."
-                },
-                {
-                    "title": "Ingredient Management:",
-                    "description": "Track available ingredients and inventory levels."
-                },
-                {
-                    "title": "Employee Management:",
-                    "description": "Manage schedules, roles, and employee responsibilities."
-                },
-                {
-                    "title": "Customer Management:",
-                    "description": "Record customer orders and preferences to provide personalized service."
-                },
-                {
-                    "title": "Order Tracking:",
-                    "description": "Monitor order statuses in real-time from initiation to delivery."
-                }
-            ],
-            "link": "https://github.com/PejperO/PizzeriaManager",
-            "img": "/public/assets/projects/pizzeria.png"
-        },
-        {
-            "title": "Website and Logo Design for an Architecture Studio",
-            "img": "/public/assets/projects/applus_main_trimmed.png",
-            "overview": [
-                "A minimalist and elegant portfolio website designed for a solo architectural studio. It showcases commercial and residential interiors, as well as architectural building designs, in a clear and modern layout.",
-                "The site focuses on visual clarity, aesthetics, and easy access to information about services, projects, and the architect."
-            ],
-            "features": [
-                { "title": "Project portfolio:", "description": "Galleries of completed interior and building designs, with dedicated pages for each project." },
-                {
-                    "title": "Service overview:",
-                    "description": "Detailed description of the studio’s offerings – from private interiors to full architectural projects."
-                },
-                {
-                    "title": "About the architect:",
-                    "description": "“About Me” section with background, experience, and design philosophy."
-                },
-                {
-                    "title": "Contact:",
-                    "description": "Direct contact information for easy communication and collaboration."
-                },
-                {
-                    "title": "Modern technologies:",
-                    "description": "Built with React + TypeScript, using Vite, Tailwind CSS, and React Router for speed, lightness, and full responsiveness."
-                }
-            ],
-            "link": "https://applus.pl"
         },
         {
             "title": "Portfolio website",
@@ -158,29 +171,34 @@
             "link": "https://github.com/PejperO/PejperO.github.io"
         },
         {
-            "title": "Deep Learning and Advanced Models",
-            "subtitle": "",
-            "img": "/public/assets/projects/python.png",
+            "title": "Pizzeria Manager",
             "overview": [
-                "These projects focus on applying deep learning techniques to complex problems using modern neural network architectures:"
+                "A comprehensive system for managing pizzerias, covering menu management, ingredient tracking, staff scheduling, customer orders, and real-time order tracking."
             ],
             "features": [
                 {
-                    "title": "Currency Exchange Rate Prediction with LSTM:",
-                    "description": "Using LSTM networks to predict the EUR/PLN exchange rate based on historical data, emphasizing next-day opening rate predictions.",
-                    "link": "https://github.com/PejperO/EUR_to_PLN_Exchange_Rate_Prediction"
+                    "title": "Menu Management:",
+                    "description": "Create, update, and organize restaurant menu items."
                 },
                 {
-                    "title": "Image Classification with CNN",
-                    "description": "Leveraging convolutional neural networks (CNNs) to classify CIFAR-10 images, optimizing architecture for accuracy.",
-                    "link": "https://github.com/PejperO/CIFAR-10_Image_Classification"
+                    "title": "Ingredient Management:",
+                    "description": "Track available ingredients and inventory levels."
                 },
                 {
-                    "title": "Regression and Classification with Neural Networks:",
-                    "description": "Comparative analysis using custom-built and Keras-based networks to tackle regression and classification tasks.",
-                    "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
+                    "title": "Employee Management:",
+                    "description": "Manage schedules, roles, and employee responsibilities."
+                },
+                {
+                    "title": "Customer Management:",
+                    "description": "Record customer orders and preferences to provide personalized service."
+                },
+                {
+                    "title": "Order Tracking:",
+                    "description": "Monitor order statuses in real-time from initiation to delivery."
                 }
-            ]
+            ],
+            "link": "https://github.com/PejperO/PizzeriaManager",
+            "img": "/public/assets/projects/pizzeria.png"
         },
         {
             "title": "Classic Machine Learning and Core Techniques",
@@ -204,24 +222,6 @@
             "link": ""
         },
         {
-            "title": "Poker Calculator (Educational Project)",
-            "disclamer": "This project is for educational purposes only and does not encourage gambling.",
-            "subtitle": "",
-            "img": "/public/assets/projects/poker.png",
-            "overview": [
-                "An Android app built with Kotlin for calculating and managing poker players' balances. Features include player management, rebuy tracking, and modern UI design.",
-                "The IOS version in Swift is in the testing phase and will be available soon."
-            ],
-            "features": [
-                { "title": "Add new players with their names." },
-                { "title": "Automatically set the starting balance and rebuy to 0." },
-                { "title": "Calculate the player's final balance, taking into account the rebuy." },
-                { "title": "Display player information in a RecyclerView." },
-                { "title": "Modern and responsive user interface design." }
-            ],
-            "link": "https://github.com/PejperO/PokerCalculator"
-        },
-        {
             "title": "Weather Wiki",
             "subtitle": "",
             "img": "/public/assets/projects/weather-wiki.png",
@@ -240,6 +240,105 @@
     ],
 
     "pl": [
+        {
+            "title": "Strona internetowa dla biura architektonicznego",
+            "img": "/public/assets/projects/applus_main_trimmed.webp",
+            "overview": [
+                "Minimalistyczna i elegancka strona portfolio zaprojektowana dla jednoosobowej pracowni architektonicznej. Prezentuje wnętrza komercyjne, prywatne oraz projekty budynków w przystępnej i nowoczesnej formie.",
+                "Strona skupia się na przejrzystości, estetyce i łatwym dostępie do informacji o usługach, projektach i osobie architekta."
+            ],
+            "features": [
+                { "title": "Portfolio projektów:", "description": "Galerie zrealizowanych wnętrz i budynków z dedykowanymi stronami dla każdego projektu."
+                },
+                {
+                    "title": "Opis oferty:",
+                    "description": "Szczegółowy zakres usług – od wnętrz prywatnych po projekty architektoniczne."
+                },
+                {
+                    "title": "Informacje o architekcie:",
+                    "description": "Sekcja „O mnie” z opisem doświadczenia i podejścia do projektowania."
+                },
+                {
+                    "title": "Kontakt:",
+                    "description": "Bezpośrednie dane kontaktowe ułatwiające nawiązanie współpracy."
+                },
+                {
+                    "title": "Nowoczesne technologie:",
+                    "description": "Strona zbudowana w React + TypeScript, z użyciem Vite, Tailwind CSS i React Router, co zapewnia szybkość, lekkość i pełną responsywność."
+                }
+            ],
+            "link": "https://applus.pl"
+        },
+        {
+            "title": "Aplikacja szachowa ze zdolnością do współpracy z innymi urządzeniami w sieci lokalnej",
+            "img": "/public/assets/projects/Chess2D.png",
+            "subtitle": "Projekt wykonany na dyplom inżynierski (Inż.)",
+            "overview": [
+                "Ten projekt obejmuje opracowanie aplikacji szachowej opartej na Javie z interfejsem graficznym. Obsługuje ona lokalną i sieciową rozgrywkę (localhost), analizę gry oraz zapisywanie/ładowanie partii z bazy danych. Zainspirowany platformami takimi jak Chess.com i Lichess.org, prototyp zawiera podstawowe funkcje, takie jak resetowanie gry, obrót planszy i analiza, prezentując potencjał Javy pomimo jej ograniczeń w zakresie tworzenia gier."
+            ],
+            "features": []
+        },
+        {
+            "title": "Voting App",
+            "img": "/public/assets/projects/Voting-app.png",
+            "overview": [
+                "Prosty pełnostackowy system do głosowania z backendem w Javie (Spring Boot) i frontendem w JavaScripcie — umożliwia zarządzanie kandydatami, wyborcami i głosami poprzez REST API, korzystając z wbudowanej bazy H2 oraz interfejsu CRUD."
+            ],
+            "features": [],
+            "link": "https://github.com/PejperO/Voting_app"
+        },
+        {
+            "title": "Głębokie uczenie i zaawansowane modele",
+            "subtitle": "",
+            "img": "/public/assets/projects/python.png",
+            "overview": [
+                "Projekty w tym obszarze koncentrują się na stosowaniu technik głębokiego uczenia się do złożonych problemów, wykorzystując nowoczesne architektury:"
+            ],
+            "features": [
+                {
+                    "title": "Prognozowanie kursu wymiany walut przy użyciu LSTM:",
+                    "description": " Implementacja sieci LSTM w celu przewidywania kursu wymiany EUR/PLN na podstawie danych historycznych, skupiając się na prognozowaniu kursu.",
+                    "link": "https://github.com/PejperO/EUR_to_PLN_Exchange_Rate_Prediction"
+                },
+                {
+                    "title": "Klasyfikacja obrazów przy użyciu CNN:",
+                    "description": "Wykorzystanie splotowych sieci neuronowych (CNN) do klasyfikacji obrazów CIFAR-10 i optymalizacja architektury w celu uzyskania dokładności.",
+                    "link": "https://github.com/PejperO/CIFAR-10_Image_Classification"
+                },
+                {
+                    "title": "Regresja i klasyfikacja za pomocą sieci neuronowych:",
+                    "description": " Analiza porównawcza wykorzystująca sieci zbudowane na zamówienie i oparte na Keras, służąca do rozwiązywania problemów regresji i klasyfikacji.",
+                    "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
+                }
+            ]
+        },
+        {
+            "title": "Poker Calculator (Projekt Edukacyjny)",
+            "disclamer": "Ten projekt jest przeznaczony wyłącznie do celów edukacyjnych. Nie zachęca do hazardu i nie powinien być używany do celów hazardowych.",
+            "subtitle": "",
+            "img": "/public/assets/projects/poker.png",
+            "overview": [
+                "Ta aplikacja Poker Calculator to oparta na Kotlinie aplikacja na Androida zaprojektowana do obliczania i zarządzania saldami graczy pokerowych. Posiada prosty interfejs do dodawania graczy i śledzenia ich wyników, w tym obsługi rebuyów.",
+                "Jest też wersja na iOS napisana w Swifcie, dostępna w repozytorium na branchu iOS."
+            ],
+            "features": [
+                { "title": "Dodaj nowych graczy z ich nazwami." },
+                { "title": "Automatycznie ustaw saldo początkowe i rebuy na 0." },
+                { "title": "Oblicz saldo końcowe gracza, biorąc pod uwagę rebuy." },
+                { "title": "Wyświetl informacje o graczu w RecyclerView." },
+                { "title": "Nowoczesny i responsywny projekt interfejsu użytkownika." }
+            ],
+            "link": "https://github.com/PejperO/PokerCalculator"
+        },
+        {
+            "title": "Random Excuse API",
+            "img": "/public/assets/projects/Random-excuse-API.png",
+            "overview": [
+                "Lekka aplikacja full‑stack prezentująca Spring Boot, projektowanie REST‑owego API oraz integrację z czystym JavaScriptem. Zawiera wbudowaną bazę danych H2 do przechowywania skategoryzowanych wymówek, endpointy umożliwiające losowe lub filtrowane pobieranie oraz prosty interfejs front‑end. Idealna jako praktyczny projekt do opanowania podstaw Javy i tworzenia aplikacji webowych."
+            ],
+            "features": [],
+            "link": "https://github.com/PejperO/Random-Excuse-API"
+        },
         {
             "title": "Minecraft Roguelike",
             "img": "/public/assets/projects/minecraft-roguelike.png",
@@ -272,33 +371,6 @@
             "link": "https://github.com/PejperO/Minecraft-Roguelike"
         },
         {
-            "title": "Aplikacja szachowa ze zdolnością do współpracy z innymi urządzeniami w sieci lokalnej",
-            "img": "/public/assets/projects/Chess2D.png",
-            "subtitle": "Projekt wykonany na dyplom inżynierski (Inż.)",
-            "overview": [
-                "Ten projekt obejmuje opracowanie aplikacji szachowej opartej na Javie z interfejsem graficznym. Obsługuje ona lokalną i sieciową rozgrywkę (localhost), analizę gry oraz zapisywanie/ładowanie partii z bazy danych. Zainspirowany platformami takimi jak Chess.com i Lichess.org, prototyp zawiera podstawowe funkcje, takie jak resetowanie gry, obrót planszy i analiza, prezentując potencjał Javy pomimo jej ograniczeń w zakresie tworzenia gier."
-            ],
-            "features": []
-        },
-        {
-            "title": "Random Excuse API",
-            "img": "/public/assets/projects/Random-excuse-API.png",
-            "overview": [
-                "Lekka aplikacja full‑stack prezentująca Spring Boot, projektowanie REST‑owego API oraz integrację z czystym JavaScriptem. Zawiera wbudowaną bazę danych H2 do przechowywania skategoryzowanych wymówek, endpointy umożliwiające losowe lub filtrowane pobieranie oraz prosty interfejs front‑end. Idealna jako praktyczny projekt do opanowania podstaw Javy i tworzenia aplikacji webowych."
-            ],
-            "features": [],
-            "link": "https://github.com/PejperO/Random-Excuse-API"
-        },
-        {
-            "title": "Votin App",
-            "img": "/public/assets/projects/Voting-app.png",
-            "overview": [
-                "Prosty pełnostackowy system do głosowania z backendem w Javie (Spring Boot) i frontendem w JavaScripcie — umożliwia zarządzanie kandydatami, wyborcami i głosami poprzez REST API, korzystając z wbudowanej bazy H2 oraz interfejsu CRUD."
-            ],
-            "features": [],
-            "link": "https://github.com/PejperO/Voting_app"
-        },
-        {
             "title": "Staff Data Manager",
             "img": "/public/assets/projects/StaffDataManager.png",
             "overview": [
@@ -306,65 +378,6 @@
             ],
             "features": [],
             "link": "https://github.com/PejperO/StaffDataManager"
-        },
-        {
-            "title": "Pizzeria Manager",
-            "overview": [
-                "Kompleksowy system do zarządzania pizzerią, obejmujący zarządzanie menu, śledzenie składników, planowanie pracy personelu, zamówienia klientów i śledzenie zamówień w czasie rzeczywistym."
-            ],
-            "features": [
-                {
-                    "title": "Zarządzanie menu:",
-                    "description": "Twórz, aktualizuj i organizuj pozycje menu restauracji."
-                },
-                {
-                    "title": "Zarządzanie składnikami:",
-                    "description": "Śledź dostępne składniki i poziomy zapasów."
-                },
-                {
-                    "title": "Zarządzanie pracownikami:",
-                    "description": "Zarządzaj harmonogramami, rolami i obowiązkami pracowników."
-                },
-                {
-                    "title": "Zarządzanie klientami:",
-                    "description": "Rejestruj zamówienia i preferencje klientów w celu zapewnienia spersonalizowanej obsługi."
-                },
-                {
-                    "title": "Śledzenie zamówień:",
-                    "description": "Śledź status zamówień w czasie rzeczywistym od początku do dostawy."
-                }
-            ],
-            "link": "https://github.com/PejperO/PizzeriaManager",
-            "img": "/public/assets/projects/pizzeria.png"
-        },
-        {
-            "title": "Strona internetowa dla biura architektonicznego",
-            "img": "/public/assets/projects/applus_main_trimmed.png",
-            "overview": [
-                "Minimalistyczna i elegancka strona portfolio zaprojektowana dla jednoosobowej pracowni architektonicznej. Prezentuje wnętrza komercyjne, prywatne oraz projekty budynków w przystępnej i nowoczesnej formie.",
-                "Strona skupia się na przejrzystości, estetyce i łatwym dostępie do informacji o usługach, projektach i osobie architekta."
-            ],
-            "features": [
-                { "title": "Portfolio projektów:", "description": "Galerie zrealizowanych wnętrz i budynków z dedykowanymi stronami dla każdego projektu."
-                },
-                {
-                    "title": "Opis oferty:",
-                    "description": "Szczegółowy zakres usług – od wnętrz prywatnych po projekty architektoniczne."
-                },
-                {
-                    "title": "Informacje o architekcie:",
-                    "description": "Sekcja „O mnie” z opisem doświadczenia i podejścia do projektowania."
-                },
-                {
-                    "title": "Kontakt:",
-                    "description": "Bezpośrednie dane kontaktowe ułatwiające nawiązanie współpracy."
-                },
-                {
-                    "title": "Nowoczesne technologie:",
-                    "description": "Strona zbudowana w React + TypeScript, z użyciem Vite, Tailwind CSS i React Router, co zapewnia szybkość, lekkość i pełną responsywność."
-                }
-            ],
-            "link": "https://applus.pl"
         },
         {
             "title": "Strona Portfolio",
@@ -399,29 +412,34 @@
             "link": "https://github.com/PejperO/PejperO.github.io"
         },
         {
-            "title": "Głębokie uczenie i zaawansowane modele",
-            "subtitle": "",
-            "img": "/public/assets/projects/python.png",
+            "title": "Pizzeria Manager",
             "overview": [
-                "Projekty w tym obszarze koncentrują się na stosowaniu technik głębokiego uczenia się do złożonych problemów, wykorzystując nowoczesne architektury:"
+                "Kompleksowy system do zarządzania pizzerią, obejmujący zarządzanie menu, śledzenie składników, planowanie pracy personelu, zamówienia klientów i śledzenie zamówień w czasie rzeczywistym."
             ],
             "features": [
                 {
-                    "title": "Prognozowanie kursu wymiany walut przy użyciu LSTM:",
-                    "description": " Implementacja sieci LSTM w celu przewidywania kursu wymiany EUR/PLN na podstawie danych historycznych, skupiając się na prognozowaniu kursu.",
-                    "link": "https://github.com/PejperO/EUR_to_PLN_Exchange_Rate_Prediction"
+                    "title": "Zarządzanie menu:",
+                    "description": "Twórz, aktualizuj i organizuj pozycje menu restauracji."
                 },
                 {
-                    "title": "Klasyfikacja obrazów przy użyciu CNN:",
-                    "description": "Wykorzystanie splotowych sieci neuronowych (CNN) do klasyfikacji obrazów CIFAR-10 i optymalizacja architektury w celu uzyskania dokładności.",
-                    "link": "https://github.com/PejperO/CIFAR-10_Image_Classification"
+                    "title": "Zarządzanie składnikami:",
+                    "description": "Śledź dostępne składniki i poziomy zapasów."
                 },
                 {
-                    "title": "Regresja i klasyfikacja za pomocą sieci neuronowych:",
-                    "description": " Analiza porównawcza wykorzystująca sieci zbudowane na zamówienie i oparte na Keras, służąca do rozwiązywania problemów regresji i klasyfikacji.",
-                    "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
+                    "title": "Zarządzanie pracownikami:",
+                    "description": "Zarządzaj harmonogramami, rolami i obowiązkami pracowników."
+                },
+                {
+                    "title": "Zarządzanie klientami:",
+                    "description": "Rejestruj zamówienia i preferencje klientów w celu zapewnienia spersonalizowanej obsługi."
+                },
+                {
+                    "title": "Śledzenie zamówień:",
+                    "description": "Śledź status zamówień w czasie rzeczywistym od początku do dostawy."
                 }
-            ]
+            ],
+            "link": "https://github.com/PejperO/PizzeriaManager",
+            "img": "/public/assets/projects/pizzeria.png"
         },
         {
             "title": "Klasyczne uczenie maszynowe i podstawowe metody",
@@ -443,23 +461,6 @@
                 }
             ],
             "link": ""
-        },
-        {
-            "title": "Poker Calculator (Projekt Edukacyjny)",
-            "disclamer": "Ten projekt jest przeznaczony wyłącznie do celów edukacyjnych. Nie zachęca do hazardu i nie powinien być używany do celów hazardowych.",
-            "subtitle": "",
-            "img": "/public/assets/projects/poker.png",
-            "overview": [
-                "Ta aplikacja Poker Calculator to oparta na Kotlinie aplikacja na Androida zaprojektowana do obliczania i zarządzania saldami graczy pokerowych. Posiada prosty interfejs do dodawania graczy i śledzenia ich wyników, w tym obsługi rebuyów."
-            ],
-            "features": [
-                { "title": "Dodaj nowych graczy z ich nazwami." },
-                { "title": "Automatycznie ustaw saldo początkowe i rebuy na 0." },
-                { "title": "Oblicz saldo końcowe gracza, biorąc pod uwagę rebuy." },
-                { "title": "Wyświetl informacje o graczu w RecyclerView." },
-                { "title": "Nowoczesny i responsywny projekt interfejsu użytkownika." }
-            ],
-            "link": "https://github.com/PejperO/PokerCalculator"
         },
         {
             "title": "Weather Wiki",
