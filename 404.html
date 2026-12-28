@@ -4,8 +4,10 @@
         <meta charset="UTF-8" />
         <title>Redirecting…</title>
         <script>
+            // Short link /tysiac typed another way: /tysiąc ("ą" is %C4%85 here), /Tysiac or /tysiac/
+            var isTysiac = /^\/tysi(a|%c4%8[45])c\/?$/i.test(location.pathname);
             var redirectTo = location.pathname + location.search + location.hash;
-            location.replace("/?redirect=" + encodeURIComponent(redirectTo));
+            location.replace(isTysiac ? "/thousand-scorekeeper/" : "/?redirect=" + encodeURIComponent(redirectTo));
         </script>
     </head>
     <body>
