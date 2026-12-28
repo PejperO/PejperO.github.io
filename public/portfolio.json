@@ -109,15 +109,30 @@
             "subtitle": "",
             "img": "/public/assets/projects/poker.png",
             "overview": [
-                "An Android app built with Kotlin for calculating and managing poker players' balances. Features include player management, rebuy tracking, and modern UI design.",
-                "There is also an iOS version written in Swift and a web version that looks and works the same in any browser, on a phone or a computer. Each has its own branch in the repository. The web version was ported with AI (Claude)."
+                "An Android app written in Kotlin that settles a poker game played with friends. Enter how much money each player finished with and how many times they bought in again, and the app shows who pays whom and how much.",
+                "There is also an iOS version written in Swift and a web version that looks and works the same in any browser, on a phone or a computer. Each has its own branch in the repository. The interface is in Polish. The web version was ported with AI (Claude) and, once opened, also works offline."
             ],
             "features": [
-                { "title": "Add new players with their names." },
-                { "title": "Automatically set the starting balance and rebuy to 0." },
-                { "title": "Calculate the player's final balance, taking into account the rebuy." },
-                { "title": "Display player information in a RecyclerView." },
-                { "title": "Modern and responsive user interface design." }
+                {
+                    "title": "Who pays whom:",
+                    "description": "The largest debt goes to the largest win, so there are always fewer transfers than players. Hold the result to copy it."
+                },
+                {
+                    "title": "Rebuys:",
+                    "description": "The price of one buy-in can be changed. With rebuys turned off you enter only wins and losses."
+                },
+                {
+                    "title": "Checking the sum:",
+                    "description": "If the amounts do not add up, the app shows how much is missing or left over."
+                },
+                {
+                    "title": "Exact amounts:",
+                    "description": "Money is counted in whole grosze (Polish cents), so nothing is lost to rounding."
+                },
+                {
+                    "title": "Technology:",
+                    "description": "Kotlin on Android, Swift on iOS, and plain HTML, CSS and JavaScript in the browser."
+                }
             ],
             "link": "https://pejpero.com/PokerCalculator/",
             "repo": "https://github.com/PejperO/PokerCalculator"
@@ -383,15 +398,30 @@
             "subtitle": "",
             "img": "/public/assets/projects/poker.png",
             "overview": [
-                "Ta aplikacja Poker Calculator to oparta na Kotlinie aplikacja na Androida zaprojektowana do obliczania i zarządzania saldami graczy pokerowych. Posiada prosty interfejs do dodawania graczy i śledzenia ich wyników, w tym obsługi rebuyów.",
-                "Jest też wersja na iOS napisana w Swifcie oraz wersja webowa, która wygląda i działa tak samo w każdej przeglądarce, na telefonie i komputerze. Każda ma swój branch w repozytorium. Wersja webowa została przeportowana z AI (Claude)."
+                "Aplikacja na Androida napisana w Kotlinie, która rozlicza grę w pokera ze znajomymi. Wpisujesz, z jaką kwotą skończył każdy gracz i ile razy się dokupował, a aplikacja pokazuje, kto komu ile oddaje.",
+                "Jest też wersja na iOS napisana w Swifcie oraz wersja webowa, która wygląda i działa tak samo w każdej przeglądarce, na telefonie i komputerze. Każda ma swój branch w repozytorium. Wersja webowa została przeportowana z AI (Claude), a po pierwszym otwarciu działa także bez internetu."
             ],
             "features": [
-                { "title": "Dodaj nowych graczy z ich nazwami." },
-                { "title": "Automatycznie ustaw saldo początkowe i rebuy na 0." },
-                { "title": "Oblicz saldo końcowe gracza, biorąc pod uwagę rebuy." },
-                { "title": "Wyświetl informacje o graczu w RecyclerView." },
-                { "title": "Nowoczesny i responsywny projekt interfejsu użytkownika." }
+                {
+                    "title": "Kto komu płaci:",
+                    "description": "Największy dług idzie do największej wygranej, więc przelewów jest zawsze mniej niż graczy. Przytrzymanie wyniku go kopiuje."
+                },
+                {
+                    "title": "Rebuy:",
+                    "description": "Cenę jednego wejścia można zmienić. Po wyłączeniu rebuy wpisujesz same wygrane i przegrane."
+                },
+                {
+                    "title": "Sprawdzanie sumy:",
+                    "description": "Jeśli kwoty się nie zgadzają, aplikacja pokazuje, ile brakuje albo ile jest za dużo."
+                },
+                {
+                    "title": "Dokładne kwoty:",
+                    "description": "Pieniądze są liczone w całych groszach, więc nic nie ginie przy zaokrąglaniu."
+                },
+                {
+                    "title": "Technologia:",
+                    "description": "Kotlin na Androidzie, Swift na iOS, a w przeglądarce czysty HTML, CSS i JavaScript."
+                }
             ],
             "link": "https://pejpero.com/PokerCalculator/",
             "repo": "https://github.com/PejperO/PokerCalculator"
