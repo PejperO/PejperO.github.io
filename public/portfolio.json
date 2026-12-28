@@ -72,6 +72,38 @@
             ]
         },
         {
+            "title": "Tysiąc Card Game Scorekeeper",
+            "img": "/public/assets/projects/tysiac.png",
+            "overview": [
+                "A score keeper for Tysiąc (Thousand), a trick-taking card game popular in Poland, made for family games of 2–4 people with real cards. Enter the bid, the card points and the marriages, and the app does the rest of the counting.",
+                "It runs right in the browser, on a phone or a computer, and once opened it also works offline. The interface is in Polish. The code was written with AI (Claude)."
+            ],
+            "features": [
+                {
+                    "title": "Scoring:",
+                    "description": "Settles the declarer's bid, rounds the defenders' points and watches the 800 threshold, bombs and the end of the game."
+                },
+                {
+                    "title": "House rules:",
+                    "description": "The threshold, rounding, bombs and a few other rules can be changed, even in the middle of a game."
+                },
+                {
+                    "title": "Easy corrections:",
+                    "description": "Any past round can be fixed, and the whole game is recalculated."
+                },
+                {
+                    "title": "Table and chart:",
+                    "description": "The whole game on a chart and in a table that can be copied to Excel."
+                },
+                {
+                    "title": "Source code:",
+                    "description": "Plain HTML, CSS and JavaScript with no dependencies.",
+                    "link": "https://github.com/PejperO/thousand-scorekeeper"
+                }
+            ],
+            "link": "https://pejpero.com/thousand-scorekeeper/"
+        },
+        {
             "title": "Poker Calculator (Educational Project)",
             "disclamer": "This project is for educational purposes only and does not encourage gambling.",
             "subtitle": "",
@@ -311,6 +343,38 @@
                     "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
                 }
             ]
+        },
+        {
+            "title": "Tysiąc – licznik punktów",
+            "img": "/public/assets/projects/tysiac.png",
+            "overview": [
+                "Licznik punktów do gry w tysiąca, zrobiony do rodzinnej gry prawdziwymi kartami w 2–4 osoby. Wpisujesz, kto grał i za ile, punkty z kart oraz meldunki, a resztę liczy aplikacja.",
+                "Działa od razu w przeglądarce, na telefonie i komputerze, a po pierwszym otwarciu także bez internetu. Kod powstał z AI (Claude)."
+            ],
+            "features": [
+                {
+                    "title": "Liczenie punktów:",
+                    "description": "Rozlicza grającego, zaokrągla punkty obrońców i pilnuje progu 800, bomb oraz końca gry."
+                },
+                {
+                    "title": "Zasady domowe:",
+                    "description": "Próg, zaokrąglanie, bomby i kilka innych zasad można zmienić nawet w trakcie gry."
+                },
+                {
+                    "title": "Łatwe poprawki:",
+                    "description": "Każde rozdanie da się poprawić, a cała gra przelicza się od nowa."
+                },
+                {
+                    "title": "Tabela i wykres:",
+                    "description": "Przebieg gry na wykresie i w tabeli, którą można skopiować do Excela."
+                },
+                {
+                    "title": "Kod źródłowy:",
+                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek.",
+                    "link": "https://github.com/PejperO/thousand-scorekeeper"
+                }
+            ],
+            "link": "https://pejpero.com/thousand-scorekeeper/"
         },
         {
             "title": "Poker Calculator (Projekt Edukacyjny)",
