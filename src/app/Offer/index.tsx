@@ -33,7 +33,7 @@ export default function Offer() {
         // Text above the particles, pointer-events-none lets them still react to the mouse
         <div className="relative z-10 pointer-events-none flex flex-col justify-center px-4 md:w-4/5 md:px-0 mx-auto h-full">
             <div>
-                <span
+                <h1
                     className="text-2xl lg:text-4xl"
                     dangerouslySetInnerHTML={{ __html: translate("offer").hello }}
                 />
