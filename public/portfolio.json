@@ -96,12 +96,12 @@
                     "description": "The whole game on a chart and in a table that can be copied to Excel."
                 },
                 {
-                    "title": "Source code:",
-                    "description": "Plain HTML, CSS and JavaScript with no dependencies.",
-                    "link": "https://github.com/PejperO/thousand-scorekeeper"
+                    "title": "Technology:",
+                    "description": "Plain HTML, CSS and JavaScript with no dependencies."
                 }
             ],
-            "link": "https://pejpero.com/thousand-scorekeeper/"
+            "link": "https://pejpero.com/thousand-scorekeeper/",
+            "repo": "https://github.com/PejperO/thousand-scorekeeper"
         },
         {
             "title": "Poker Calculator (Educational Project)",
@@ -369,12 +369,12 @@
                     "description": "Przebieg gry na wykresie i w tabeli, którą można skopiować do Excela."
                 },
                 {
-                    "title": "Kod źródłowy:",
-                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek.",
-                    "link": "https://github.com/PejperO/thousand-scorekeeper"
+                    "title": "Technologia:",
+                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek."
                 }
             ],
-            "link": "https://pejpero.com/thousand-scorekeeper/"
+            "link": "https://pejpero.com/thousand-scorekeeper/",
+            "repo": "https://github.com/PejperO/thousand-scorekeeper"
         },
         {
             "title": "Poker Calculator (Projekt Edukacyjny)",

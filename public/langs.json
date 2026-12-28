@@ -78,6 +78,8 @@
             "intro": "Here are my favorites: ",
             "overview": "About",
             "view": "View Project",
+            "open": "Open App",
+            "code": "View Code",
             "features": "Details"
         }
     },
@@ -160,6 +162,8 @@
             "intro": "To są moje ulubione:",
             "overview": "Opis",
             "view": "Zobacz projekt",
+            "open": "Otwórz aplikację",
+            "code": "Zobacz kod",
             "features": "Cechy"
         }
     }
