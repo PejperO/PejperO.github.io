@@ -110,7 +110,7 @@
             "img": "/public/assets/projects/poker.png",
             "overview": [
                 "An Android app built with Kotlin for calculating and managing poker players' balances. Features include player management, rebuy tracking, and modern UI design.",
-                "There is also an iOS version written in Swift, available on the iOS branch of the repository."
+                "There is also an iOS version written in Swift and a web version that looks and works the same in any browser, on a phone or a computer. Each has its own branch in the repository. The web version was ported with AI (Claude)."
             ],
             "features": [
                 { "title": "Add new players with their names." },
@@ -119,7 +119,8 @@
                 { "title": "Display player information in a RecyclerView." },
                 { "title": "Modern and responsive user interface design." }
             ],
-            "link": "https://github.com/PejperO/PokerCalculator"
+            "link": "https://pejpero.com/PokerCalculator/",
+            "repo": "https://github.com/PejperO/PokerCalculator"
         },
         {
             "title": "Random Excuse API",
@@ -383,7 +384,7 @@
             "img": "/public/assets/projects/poker.png",
             "overview": [
                 "Ta aplikacja Poker Calculator to oparta na Kotlinie aplikacja na Androida zaprojektowana do obliczania i zarządzania saldami graczy pokerowych. Posiada prosty interfejs do dodawania graczy i śledzenia ich wyników, w tym obsługi rebuyów.",
-                "Jest też wersja na iOS napisana w Swifcie, dostępna w repozytorium na branchu iOS."
+                "Jest też wersja na iOS napisana w Swifcie oraz wersja webowa, która wygląda i działa tak samo w każdej przeglądarce, na telefonie i komputerze. Każda ma swój branch w repozytorium. Wersja webowa została przeportowana z AI (Claude)."
             ],
             "features": [
                 { "title": "Dodaj nowych graczy z ich nazwami." },
@@ -392,7 +393,8 @@
                 { "title": "Wyświetl informacje o graczu w RecyclerView." },
                 { "title": "Nowoczesny i responsywny projekt interfejsu użytkownika." }
             ],
-            "link": "https://github.com/PejperO/PokerCalculator"
+            "link": "https://pejpero.com/PokerCalculator/",
+            "repo": "https://github.com/PejperO/PokerCalculator"
         },
         {
             "title": "Random Excuse API",
