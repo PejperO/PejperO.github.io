@@ -57,14 +57,23 @@ export const ProjectCard = ({ project, right }: { project: Project; right: boole
                         </div>
                     )}
 
-                    <div className="mt-6">
+                    <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
                         {project.link && (
                             <a
                                 href={project.link}
                                 target="_blank"
                                 className="underline font-bold text-xl hover:text-blue-500"
                             >
-                                {translate("portfolio").view}
+                                {project.repo ? translate("portfolio").open : translate("portfolio").view}
+                            </a>
+                        )}
+                        {project.repo && (
+                            <a
+                                href={project.repo}
+                                target="_blank"
+                                className="underline font-bold text-xl hover:text-blue-500"
+                            >
+                                {translate("portfolio").code}
                             </a>
                         )}
                     </div>
