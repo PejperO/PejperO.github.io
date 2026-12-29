@@ -4,10 +4,11 @@
         <meta charset="UTF-8" />
         <title>Redirecting…</title>
         <script>
-            // Short links typed another way: /tysiąc ("ą" is %C4%85 here), /Tysiac, /poker/ or /pokercalculator
+            // Short links typed another way: /tysiąc ("ą" is %C4%85 here), /Tysiac, /poker/, /pokercalculator or /blackjack
             var path = location.pathname;
             var app = /^\/tysi(a|%c4%8[45])c\/?$/i.test(path) ? "/thousand-scorekeeper/"
-                : /^\/poker(-?calculator)?\/?$/i.test(path) ? "/PokerCalculator/" : "";
+                : /^\/poker(-?calculator)?\/?$/i.test(path) ? "/PokerCalculator/"
+                : /^\/(bj|black-?jack)\/?$/i.test(path) ? "/BlackJack/" : "";
             var redirectTo = path + location.search + location.hash;
             // path is already the app's address when its own Pages are off; redirecting there again would never end
             location.replace(app && app !== path ? app : "/?redirect=" + encodeURIComponent(redirectTo));
