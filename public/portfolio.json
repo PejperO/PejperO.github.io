@@ -72,6 +72,38 @@
             ]
         },
         {
+            "title": "BlackJack in Cosy Pixel Art",
+            "img": "/public/assets/projects/blackjack.png",
+            "overview": [
+                "A blackjack game for the few minutes before a meeting, made for phones first. You can play it wild with no hints, train with Bolec, a joker who teaches you strategy and trash-talks you along the way, or learn the rules from zero.",
+                "It runs right in the browser, on a phone or a computer, in Polish and English, and once opened it also works offline. It is play money only: chips cannot be bought or cashed out. The code was written with AI (Claude)."
+            ],
+            "features": [
+                {
+                    "title": "Training:",
+                    "description": "Every move shows its exact chance of winning, and Bolec says what he would do and what he thinks of your choice."
+                },
+                {
+                    "title": "Fair cards:",
+                    "description": "One deck of 52 cards, shuffled before every hand, and the odds are calculated exactly, not simulated."
+                },
+                {
+                    "title": "Summary:",
+                    "description": "After a session you get a casino receipt with a grade, the cost of your mistakes and every hand you played."
+                },
+                {
+                    "title": "Graphics and sound:",
+                    "description": "The whole game is drawn and its sound is synthesised in code, with no image or audio files."
+                },
+                {
+                    "title": "Technology:",
+                    "description": "Plain HTML, CSS and JavaScript with no dependencies."
+                }
+            ],
+            "link": "https://pejpero.com/BlackJack/",
+            "repo": "https://github.com/PejperO/BlackJack"
+        },
+        {
             "title": "Tysiąc Card Game Scorekeeper",
             "img": "/public/assets/projects/tysiac.png",
             "overview": [
@@ -359,6 +391,38 @@
                     "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
                 }
             ]
+        },
+        {
+            "title": "BlackJack w cosy pixel arcie",
+            "img": "/public/assets/projects/blackjack.png",
+            "overview": [
+                "Blackjack na kilka minut przed spotkaniem, robiony przede wszystkim pod telefon. Można grać na żywioł bez podpowiedzi, trenować z Bolcem, jokerem, który uczy strategii i przy okazji trashtalkuje, albo poznać zasady od zera.",
+                "Działa od razu w przeglądarce, na telefonie i komputerze, po polsku i angielsku, a po pierwszym otwarciu także bez internetu. Gra jest tylko na niby: żetonów nie da się kupić ani wymienić na pieniądze. Kod powstał z AI (Claude)."
+            ],
+            "features": [
+                {
+                    "title": "Szkółka:",
+                    "description": "Przy każdym ruchu widać dokładną szansę na wygraną, a Bolec mówi, co sam by zrobił i co myśli o Twoim wyborze."
+                },
+                {
+                    "title": "Uczciwe karty:",
+                    "description": "Jedna talia 52 kart, tasowana przed każdą ręką, a szanse są liczone dokładnie, bez symulacji."
+                },
+                {
+                    "title": "Podsumowanie:",
+                    "description": "Po sesji dostajesz paragon z kasyna: ocenę, koszt błędów i wszystkie zagrane ręce."
+                },
+                {
+                    "title": "Grafika i dźwięk:",
+                    "description": "Cała gra jest rysowana, a dźwięk tworzony w kodzie, bez plików graficznych i dźwiękowych."
+                },
+                {
+                    "title": "Technologia:",
+                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek."
+                }
+            ],
+            "link": "https://pejpero.com/BlackJack/",
+            "repo": "https://github.com/PejperO/BlackJack"
         },
         {
             "title": "Tysiąc – licznik punktów",
