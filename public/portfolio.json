@@ -92,6 +92,10 @@
                     "description": "After a session you get a casino receipt with a grade, the cost of your mistakes and every hand you played."
                 },
                 {
+                    "title": "Something to come back for:",
+                    "description": "Scratch cards, a small bonus for every day you play, a shop with new looks for the table, a player's file with badges, and one secret."
+                },
+                {
                     "title": "Graphics and sound:",
                     "description": "The whole game is drawn and its sound is synthesised in code, with no image or audio files."
                 },
@@ -411,6 +415,10 @@
                 {
                     "title": "Podsumowanie:",
                     "description": "Po sesji dostajesz paragon z kasyna: ocenę, koszt błędów i wszystkie zagrane ręce."
+                },
+                {
+                    "title": "Po co wracać:",
+                    "description": "Zdrapki, drobny bonus za każdy dzień gry, sklepik z nowym wyglądem stołu, teczka gracza z odznakami i jeden sekret."
                 },
                 {
                     "title": "Grafika i dźwięk:",
