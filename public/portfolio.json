@@ -72,6 +72,42 @@
             ]
         },
         {
+            "title": "Candlelight Casino in Cosy Pixel Art",
+            "img": "/public/assets/projects/candlelight-casino.png",
+            "overview": [
+                "A whole casino in an old castle, grown out of my BlackJack and made for a computer with a mouse. You push the gate open, walk into the hall and sit down to blackjack, European roulette, baccarat, casino hold'em, craps, a one-armed bandit or a wheel of fortune. Bolec, a joker who knows every odd in the house, does the maths and trash-talks you.",
+                "It runs right in the browser, in Polish and English, and once opened it also works offline. A phone held on its side will do too. It is play money only: coins cannot be bought or cashed out. The code was written with AI (Claude)."
+            ],
+            "features": [
+                {
+                    "title": "Eight games:",
+                    "description": "Seven in the hall and one more up in the tower, which opens with a key. Every table has a cheat sheet and hints you can switch on or off."
+                },
+                {
+                    "title": "Fair odds:",
+                    "description": "The odds are those of a real casino, calculated exactly, not simulated. Cards, dice, the ball and the reels all come from a cryptographic random generator."
+                },
+                {
+                    "title": "A living hall:",
+                    "description": "Guests come and go with the time of day, the barman has errands, gossip and drinks that bend luck for a few rounds, and every week brings an event. The castle dresses up for the seasons and holidays."
+                },
+                {
+                    "title": "Something to come back for:",
+                    "description": "One wallet for all the games, scratch cards, 60 badges, a shop with new looks, and a file that lets you move your save to another computer."
+                },
+                {
+                    "title": "A beginning and an ending:",
+                    "description": "A short intro, an ending with film-style credits, after which the game goes on, and one secret."
+                },
+                {
+                    "title": "Technology:",
+                    "description": "Plain HTML, CSS and JavaScript with no dependencies. All graphics, sound and music are made in code, with no image or audio files."
+                }
+            ],
+            "link": "https://pejpero.com/CandlelightCasino/",
+            "repo": "https://github.com/PejperO/CandlelightCasino"
+        },
+        {
             "title": "BlackJack in Cosy Pixel Art",
             "img": "/public/assets/projects/blackjack.png",
             "overview": [
@@ -395,6 +431,42 @@
                     "link": "https://github.com/PejperO/Neural_Network_Regression_and_Classification"
                 }
             ]
+        },
+        {
+            "title": "Candlelight Casino w cosy pixel arcie",
+            "img": "/public/assets/projects/candlelight-casino.png",
+            "overview": [
+                "Całe kasyno w starym zamku. Wyrosło z mojego BlackJacka i jest robione przede wszystkim pod komputer z myszą. Otwierasz bramę, wchodzisz do sali i siadasz do blackjacka, ruletki europejskiej, bakarata, casino hold'em, kości, jednorękiego bandyty albo koła fortuny. Bolec, joker, który zna tu każdą szansę, liczy procenty i trashtalkuje.",
+                "Działa od razu w przeglądarce, po polsku i angielsku, a po pierwszym otwarciu także bez internetu. Na telefonie trzymanym poziomo też da się pograć. Gra jest tylko na niby: monet nie da się kupić ani wymienić na pieniądze. Kod powstał z AI (Claude)."
+            ],
+            "features": [
+                {
+                    "title": "Osiem gier:",
+                    "description": "Siedem w sali i jedna na wieży, którą otwiera się kluczem. Przy każdym stole jest ściąga i podpowiedzi, które można włączyć albo wyłączyć."
+                },
+                {
+                    "title": "Uczciwe szanse:",
+                    "description": "Takie jak w prawdziwym kasynie i liczone dokładnie, bez symulacji. Karty, kości, kulka i bębny korzystają z kryptograficznego generatora losowego."
+                },
+                {
+                    "title": "Żywa sala:",
+                    "description": "Goście przychodzą i wychodzą zależnie od pory dnia, barman ma zlecenia, plotki i napoje, które na kilka rund naginają szczęście, a co tydzień coś się dzieje. Zamek zmienia się z porami roku i świętami."
+                },
+                {
+                    "title": "Po co wracać:",
+                    "description": "Jeden portfel na wszystkie gry, zdrapki, 60 odznak, sklepik z nowym wyglądem i zapis do pliku, który można przenieść na inny komputer."
+                },
+                {
+                    "title": "Początek i koniec:",
+                    "description": "Krótki wstęp, zakończenie z napisami jak w filmie, po którym gra toczy się dalej, i jeden sekret."
+                },
+                {
+                    "title": "Technologia:",
+                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek. Grafika, dźwięk i muzyka powstają w kodzie, bez plików graficznych i dźwiękowych."
+                }
+            ],
+            "link": "https://pejpero.com/CandlelightCasino/",
+            "repo": "https://github.com/PejperO/CandlelightCasino"
         },
         {
             "title": "BlackJack w cosy pixel arcie",
