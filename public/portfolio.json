@@ -81,7 +81,7 @@
             "features": [
                 {
                     "title": "Training:",
-                    "description": "Every move shows its exact chance of winning, and Bolec says what he would do and what he thinks of your choice."
+                    "description": "Every move shows its exact chance of winning, and Bolec says what he would do and what he thinks of your choice. The moves you keep getting wrong come back in a one-minute drill."
                 },
                 {
                     "title": "Fair cards:",
@@ -97,7 +97,7 @@
                 },
                 {
                     "title": "Graphics and sound:",
-                    "description": "The whole game is drawn and its sound is synthesised in code, with no image or audio files."
+                    "description": "The whole game is drawn and its sound is synthesised in code, with no image or audio files. The room dresses up for the seasons and holidays."
                 },
                 {
                     "title": "Technology:",
@@ -406,7 +406,7 @@
             "features": [
                 {
                     "title": "Szkółka:",
-                    "description": "Przy każdym ruchu widać dokładną szansę na wygraną, a Bolec mówi, co sam by zrobił i co myśli o Twoim wyborze."
+                    "description": "Przy każdym ruchu widać dokładną szansę na wygraną, a Bolec mówi, co sam by zrobił i co myśli o Twoim wyborze. Ruchy, na których się mylisz, wracają w minutowej Powtórce."
                 },
                 {
                     "title": "Uczciwe karty:",
@@ -422,7 +422,7 @@
                 },
                 {
                     "title": "Grafika i dźwięk:",
-                    "description": "Cała gra jest rysowana, a dźwięk tworzony w kodzie, bez plików graficznych i dźwiękowych."
+                    "description": "Cała gra jest rysowana, a dźwięk tworzony w kodzie, bez plików graficznych i dźwiękowych. Sala zmienia się z porami roku i świętami."
                 },
                 {
                     "title": "Technologia:",
