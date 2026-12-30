@@ -85,7 +85,7 @@
                 },
                 {
                     "title": "Fair cards:",
-                    "description": "One deck of 52 cards, shuffled before every hand, and the odds are calculated exactly, not simulated."
+                    "description": "Six decks like in a real casino, shuffled before every hand, and the odds are calculated exactly, not simulated."
                 },
                 {
                     "title": "Summary:",
@@ -410,7 +410,7 @@
                 },
                 {
                     "title": "Uczciwe karty:",
-                    "description": "Jedna talia 52 kart, tasowana przed każdą ręką, a szanse są liczone dokładnie, bez symulacji."
+                    "description": "Sześć talii jak w prawdziwym kasynie, tasowanych przed każdą ręką, a szanse są liczone dokładnie, bez symulacji."
                 },
                 {
                     "title": "Podsumowanie:",
