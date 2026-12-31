@@ -4,28 +4,10 @@
             "title": "Website and Logo Design for an Architecture Studio",
             "img": "/public/assets/projects/applus_main_trimmed.webp",
             "overview": [
-                "A minimalist and elegant portfolio website designed for a solo architectural studio. It showcases commercial and residential interiors, as well as architectural building designs, in a clear and modern layout.",
-                "The site focuses on visual clarity, aesthetics, and easy access to information about services, projects, and the architect."
+                "A minimalist website for a solo architecture studio: completed interiors and buildings, services, a few words about the architect and contact details.",
+                "React, TypeScript, Vite and Tailwind CSS."
             ],
-            "features": [
-                { "title": "Project portfolio:", "description": "Galleries of completed interior and building designs, with dedicated pages for each project." },
-                {
-                    "title": "Service overview:",
-                    "description": "Detailed description of the studio’s offerings – from private interiors to full architectural projects."
-                },
-                {
-                    "title": "About the architect:",
-                    "description": "“About Me” section with background, experience, and design philosophy."
-                },
-                {
-                    "title": "Contact:",
-                    "description": "Direct contact information for easy communication and collaboration."
-                },
-                {
-                    "title": "Modern technologies:",
-                    "description": "Built with React + TypeScript, using Vite, Tailwind CSS, and React Router for speed, lightness, and full responsiveness."
-                }
-            ],
+            "features": [],
             "link": "https://applus.pl"
         },
         {
@@ -86,35 +68,10 @@
             "title": "BlackJack in Cosy Pixel Art",
             "img": "/public/assets/projects/blackjack.png",
             "overview": [
-                "A blackjack game for the few minutes before a meeting, made for phones first. You can play it wild with no hints, train with Bolec, a joker who teaches you strategy and trash-talks you along the way, or learn the rules from zero.",
-                "It runs right in the browser, on a phone or a computer, in Polish and English, and once opened it also works offline. It is play money only: chips cannot be bought or cashed out. The code was written with AI (Claude)."
+                "Blackjack for the few minutes before a meeting, made for phones first. Bolec, a joker, teaches you strategy, shows the chance of winning at every move and trash-talks you. You can also play it wild, with no hints.",
+                "Runs in the browser, also offline. Play money only. No libraries, and all the graphics and sound are made in code, written with AI (Claude)."
             ],
-            "features": [
-                {
-                    "title": "Training:",
-                    "description": "Every move shows its exact chance of winning, and Bolec says what he would do and what he thinks of your choice. The moves you keep getting wrong come back in a one-minute drill."
-                },
-                {
-                    "title": "Fair cards:",
-                    "description": "Six decks like in a real casino, shuffled before every hand, and the odds are calculated exactly, not simulated."
-                },
-                {
-                    "title": "Summary:",
-                    "description": "After a session you get a casino receipt with a grade, the cost of your mistakes and every hand you played."
-                },
-                {
-                    "title": "Something to come back for:",
-                    "description": "Bolec asks your name and remembers it. There are scratch cards, a small bonus for every day you play, a shop with new looks for the table, a player's file with 24 badges, and one secret. The whole game can be saved to a file and moved to another device."
-                },
-                {
-                    "title": "Graphics and sound:",
-                    "description": "The whole game is drawn and its sound is synthesised in code, with no image or audio files. The room dresses up for the seasons and holidays, and now and then a small scene plays out at the table."
-                },
-                {
-                    "title": "Technology:",
-                    "description": "Plain HTML, CSS and JavaScript with no dependencies."
-                }
-            ],
+            "features": [],
             "link": "https://pejpero.com/BlackJack/",
             "repo": "https://github.com/PejperO/BlackJack"
         },
@@ -122,31 +79,10 @@
             "title": "Tysiąc Card Game Scorekeeper",
             "img": "/public/assets/projects/tysiac.png",
             "overview": [
-                "A score keeper for Tysiąc (Thousand), a trick-taking card game popular in Poland, made for family games of 2–4 people with real cards. Enter the bid, the card points and the marriages, and the app does the rest of the counting.",
-                "It runs right in the browser, on a phone or a computer, and once opened it also works offline. The interface is in Polish. The code was written with AI (Claude)."
+                "A score keeper for Tysiąc (Thousand), a card game popular in Poland, made for family games of 2–4 people with real cards. Enter the bid, the card points and the marriages, and the app does the rest.",
+                "Runs in the browser, also offline. The interface is in Polish. Plain HTML, CSS and JavaScript, written with AI (Claude)."
             ],
-            "features": [
-                {
-                    "title": "Scoring:",
-                    "description": "Settles the declarer's bid, rounds the defenders' points and watches the 800 threshold, bombs and the end of the game."
-                },
-                {
-                    "title": "House rules:",
-                    "description": "The threshold, rounding, bombs and a few other rules can be changed, even in the middle of a game."
-                },
-                {
-                    "title": "Easy corrections:",
-                    "description": "Any past round can be fixed, and the whole game is recalculated."
-                },
-                {
-                    "title": "Table and chart:",
-                    "description": "The whole game on a chart and in a table that can be copied to Excel."
-                },
-                {
-                    "title": "Technology:",
-                    "description": "Plain HTML, CSS and JavaScript with no dependencies."
-                }
-            ],
+            "features": [],
             "link": "https://pejpero.com/thousand-scorekeeper/",
             "repo": "https://github.com/PejperO/thousand-scorekeeper"
         },
@@ -156,31 +92,10 @@
             "subtitle": "",
             "img": "/public/assets/projects/poker.png",
             "overview": [
-                "An Android app written in Kotlin that settles a poker game played with friends. Enter how much money each player finished with and how many times they bought in again, and the app shows who pays whom and how much.",
-                "There is also an iOS version written in Swift and a web version that looks and works the same in any browser, on a phone or a computer. Each has its own branch in the repository. The interface is in Polish. The web version was ported with AI (Claude) and, once opened, also works offline."
+                "Settles a poker game played with friends. Enter how much money each player finished with and how many times they bought in again, and the app shows who pays whom and how much.",
+                "There are three versions: Android (Kotlin), iOS (Swift) and a web one, ported with AI (Claude), which also works offline. The interface is in Polish."
             ],
-            "features": [
-                {
-                    "title": "Who pays whom:",
-                    "description": "The largest debt goes to the largest win, so there are always fewer transfers than players. Hold the result to copy it."
-                },
-                {
-                    "title": "Rebuys:",
-                    "description": "The price of one buy-in can be changed. With rebuys turned off you enter only wins and losses."
-                },
-                {
-                    "title": "Checking the sum:",
-                    "description": "If the amounts do not add up, the app shows how much is missing or left over."
-                },
-                {
-                    "title": "Exact amounts:",
-                    "description": "Money is counted in whole grosze (Polish cents), so nothing is lost to rounding."
-                },
-                {
-                    "title": "Technology:",
-                    "description": "Kotlin on Android, Swift on iOS, and plain HTML, CSS and JavaScript in the browser."
-                }
-            ],
+            "features": [],
             "link": "https://pejpero.com/PokerCalculator/",
             "repo": "https://github.com/PejperO/PokerCalculator"
         },
@@ -197,31 +112,10 @@
             "title": "Minecraft Roguelike",
             "img": "/public/assets/projects/minecraft-roguelike.png",
             "overview": [
-                "A lightweight roguelike-style survival game written in Python with Pygame Zero. The player explores a procedurally generated, tile-based world, survives against Minecraft-inspired enemies and scores points for every second stayed alive.",
-                "The entire game — rendering, world generation, player and enemy logic, UI and game states — lives in a single main.py file, without any game engine or framework overhead."
+                "A roguelike-style survival game written in Python with Pygame Zero. The tile-based world is new in every run, creeper-style enemies chase you, and every second alive scores points.",
+                "The whole game fits in a single main.py file."
             ],
-            "features": [
-                {
-                    "title": "Procedural world:",
-                    "description": "A new tile map is generated on every run, with grass, stone, water and trees, and a guaranteed safe starting area."
-                },
-                {
-                    "title": "Grid movement:",
-                    "description": "Classic tile-by-tile roguelike movement, controlled with WSAD or the arrow keys."
-                },
-                {
-                    "title": "Enemy AI:",
-                    "description": "Creeper-style enemies track the player, avoid blocked tiles and deal damage on contact."
-                },
-                {
-                    "title": "Health and score:",
-                    "description": "Three hit points with invulnerability frames after taking damage, and a score that grows the longer you survive."
-                },
-                {
-                    "title": "Game states and sound:",
-                    "description": "A menu with a music toggle, active gameplay and a death screen with a restart loop, backed by safe audio playback."
-                }
-            ],
+            "features": [],
             "link": "https://github.com/PejperO/Minecraft-Roguelike"
         },
         {
@@ -238,60 +132,18 @@
             "subtitle": "",
             "img": "/public/assets/projects/portfolio.png",
             "overview": [
-                "This project is a static portfolio website designed to showcase my skills, projects, and contact information. The site is built using HTML, CSS, and JavaScript, with the particles.js library for background animations.",
-                "The website consists of three main sections: a homepage, a portfolio, and a contact page, providing a clean and interactive user experience."
+                "The website you are looking at: my projects, skills and contact details, in English and Polish.",
+                "TypeScript and ft_react, a small React-like library, with a particles.js background that reacts to the mouse."
             ],
-            "features": [
-                {
-                    "title": "Responsiveness:",
-                    "description": "Adapts to different screen resolutions and system themes (dark/light)."
-                },
-                {
-                    "title": "Smooth Scrolling:",
-                    "description": "Intuitive navigation between sections."
-                },
-                {
-                    "title": "Language Switching:",
-                    "description": "Supports two languages (English and Polish) with user preference saved."
-                },
-                {
-                    "title": "Custom Cursor:",
-                    "description": "A glowing white dot replaces the default mouse cursor."
-                },
-                {
-                    "title": "Particle Animations:",
-                    "description": "Dynamic background that reacts to mouse movement."
-                }
-            ],
+            "features": [],
             "link": "https://github.com/PejperO/PejperO.github.io"
         },
         {
             "title": "Pizzeria Manager",
             "overview": [
-                "A comprehensive system for managing pizzerias, covering menu management, ingredient tracking, staff scheduling, customer orders, and real-time order tracking."
+                "A system for running a pizzeria: the menu, ingredients, staff schedules, customer orders and real-time order tracking."
             ],
-            "features": [
-                {
-                    "title": "Menu Management:",
-                    "description": "Create, update, and organize restaurant menu items."
-                },
-                {
-                    "title": "Ingredient Management:",
-                    "description": "Track available ingredients and inventory levels."
-                },
-                {
-                    "title": "Employee Management:",
-                    "description": "Manage schedules, roles, and employee responsibilities."
-                },
-                {
-                    "title": "Customer Management:",
-                    "description": "Record customer orders and preferences to provide personalized service."
-                },
-                {
-                    "title": "Order Tracking:",
-                    "description": "Monitor order statuses in real-time from initiation to delivery."
-                }
-            ],
+            "features": [],
             "link": "https://github.com/PejperO/PizzeriaManager",
             "img": "/public/assets/projects/pizzeria.png"
         },
@@ -339,29 +191,10 @@
             "title": "Strona internetowa dla biura architektonicznego",
             "img": "/public/assets/projects/applus_main_trimmed.webp",
             "overview": [
-                "Minimalistyczna i elegancka strona portfolio zaprojektowana dla jednoosobowej pracowni architektonicznej. Prezentuje wnętrza komercyjne, prywatne oraz projekty budynków w przystępnej i nowoczesnej formie.",
-                "Strona skupia się na przejrzystości, estetyce i łatwym dostępie do informacji o usługach, projektach i osobie architekta."
+                "Minimalistyczna strona dla jednoosobowej pracowni architektonicznej: realizacje wnętrz i budynków, oferta, kilka słów o architekcie i kontakt.",
+                "React, TypeScript, Vite i Tailwind CSS."
             ],
-            "features": [
-                { "title": "Portfolio projektów:", "description": "Galerie zrealizowanych wnętrz i budynków z dedykowanymi stronami dla każdego projektu."
-                },
-                {
-                    "title": "Opis oferty:",
-                    "description": "Szczegółowy zakres usług – od wnętrz prywatnych po projekty architektoniczne."
-                },
-                {
-                    "title": "Informacje o architekcie:",
-                    "description": "Sekcja „O mnie” z opisem doświadczenia i podejścia do projektowania."
-                },
-                {
-                    "title": "Kontakt:",
-                    "description": "Bezpośrednie dane kontaktowe ułatwiające nawiązanie współpracy."
-                },
-                {
-                    "title": "Nowoczesne technologie:",
-                    "description": "Strona zbudowana w React + TypeScript, z użyciem Vite, Tailwind CSS i React Router, co zapewnia szybkość, lekkość i pełną responsywność."
-                }
-            ],
+            "features": [],
             "link": "https://applus.pl"
         },
         {
@@ -422,35 +255,10 @@
             "title": "BlackJack w cosy pixel arcie",
             "img": "/public/assets/projects/blackjack.png",
             "overview": [
-                "Blackjack na kilka minut przed spotkaniem, robiony przede wszystkim pod telefon. Można grać na żywioł bez podpowiedzi, trenować z Bolcem, jokerem, który uczy strategii i przy okazji trashtalkuje, albo poznać zasady od zera.",
-                "Działa od razu w przeglądarce, na telefonie i komputerze, po polsku i angielsku, a po pierwszym otwarciu także bez internetu. Gra jest tylko na niby: żetonów nie da się kupić ani wymienić na pieniądze. Kod powstał z AI (Claude)."
+                "Blackjack na kilka minut przed spotkaniem, przede wszystkim na telefon. Bolec, joker, uczy strategii, przy każdym ruchu pokazuje szansę na wygraną i trashtalkuje. Można też grać na żywioł, bez podpowiedzi.",
+                "Działa w przeglądarce, także bez internetu. Gra jest tylko na niby, bez prawdziwych pieniędzy. Bez bibliotek, a cała grafika i dźwięk powstają w kodzie, pisanym z AI (Claude)."
             ],
-            "features": [
-                {
-                    "title": "Szkółka:",
-                    "description": "Przy każdym ruchu widać dokładną szansę na wygraną, a Bolec mówi, co sam by zrobił i co myśli o Twoim wyborze. Ruchy, na których się mylisz, wracają w minutowej Powtórce."
-                },
-                {
-                    "title": "Uczciwe karty:",
-                    "description": "Sześć talii jak w prawdziwym kasynie, tasowanych przed każdą ręką, a szanse są liczone dokładnie, bez symulacji."
-                },
-                {
-                    "title": "Podsumowanie:",
-                    "description": "Po sesji dostajesz paragon z kasyna: ocenę, koszt błędów i wszystkie zagrane ręce."
-                },
-                {
-                    "title": "Po co wracać:",
-                    "description": "Bolec pyta o imię i je pamięta. Do tego zdrapki, drobny bonus za każdy dzień gry, sklepik z nowym wyglądem stołu, teczka gracza z 24 odznakami i jeden sekret. Całą grę można zapisać do pliku i przenieść na inne urządzenie."
-                },
-                {
-                    "title": "Grafika i dźwięk:",
-                    "description": "Cała gra jest rysowana, a dźwięk tworzony w kodzie, bez plików graficznych i dźwiękowych. Sala zmienia się z porami roku i świętami, a co jakiś czas przy stole rozgrywa się mała scenka."
-                },
-                {
-                    "title": "Technologia:",
-                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek."
-                }
-            ],
+            "features": [],
             "link": "https://pejpero.com/BlackJack/",
             "repo": "https://github.com/PejperO/BlackJack"
         },
@@ -458,31 +266,10 @@
             "title": "Tysiąc – licznik punktów",
             "img": "/public/assets/projects/tysiac.png",
             "overview": [
-                "Licznik punktów do gry w tysiąca, zrobiony do rodzinnej gry prawdziwymi kartami w 2–4 osoby. Wpisujesz, kto grał i za ile, punkty z kart oraz meldunki, a resztę liczy aplikacja.",
-                "Działa od razu w przeglądarce, na telefonie i komputerze, a po pierwszym otwarciu także bez internetu. Kod powstał z AI (Claude)."
+                "Licznik punktów do rodzinnej gry w tysiąca prawdziwymi kartami, w 2–4 osoby. Wpisujesz, kto grał i za ile, punkty z kart oraz meldunki, a resztę liczy aplikacja.",
+                "Działa w przeglądarce, także bez internetu. Czysty HTML, CSS i JavaScript, pisany z AI (Claude)."
             ],
-            "features": [
-                {
-                    "title": "Liczenie punktów:",
-                    "description": "Rozlicza grającego, zaokrągla punkty obrońców i pilnuje progu 800, bomb oraz końca gry."
-                },
-                {
-                    "title": "Zasady domowe:",
-                    "description": "Próg, zaokrąglanie, bomby i kilka innych zasad można zmienić nawet w trakcie gry."
-                },
-                {
-                    "title": "Łatwe poprawki:",
-                    "description": "Każde rozdanie da się poprawić, a cała gra przelicza się od nowa."
-                },
-                {
-                    "title": "Tabela i wykres:",
-                    "description": "Przebieg gry na wykresie i w tabeli, którą można skopiować do Excela."
-                },
-                {
-                    "title": "Technologia:",
-                    "description": "Czysty HTML, CSS i JavaScript, bez żadnych bibliotek."
-                }
-            ],
+            "features": [],
             "link": "https://pejpero.com/thousand-scorekeeper/",
             "repo": "https://github.com/PejperO/thousand-scorekeeper"
         },
@@ -492,31 +279,10 @@
             "subtitle": "",
             "img": "/public/assets/projects/poker.png",
             "overview": [
-                "Aplikacja na Androida napisana w Kotlinie, która rozlicza grę w pokera ze znajomymi. Wpisujesz, z jaką kwotą skończył każdy gracz i ile razy się dokupował, a aplikacja pokazuje, kto komu ile oddaje.",
-                "Jest też wersja na iOS napisana w Swifcie oraz wersja webowa, która wygląda i działa tak samo w każdej przeglądarce, na telefonie i komputerze. Każda ma swój branch w repozytorium. Wersja webowa została przeportowana z AI (Claude), a po pierwszym otwarciu działa także bez internetu."
+                "Rozlicza grę w pokera ze znajomymi. Wpisujesz, z jaką kwotą skończył każdy gracz i ile razy się dokupował, a aplikacja pokazuje, kto komu ile oddaje.",
+                "Są trzy wersje: na Androida (Kotlin), na iOS (Swift) i webowa, przeportowana z AI (Claude), która działa także bez internetu."
             ],
-            "features": [
-                {
-                    "title": "Kto komu płaci:",
-                    "description": "Największy dług idzie do największej wygranej, więc przelewów jest zawsze mniej niż graczy. Przytrzymanie wyniku go kopiuje."
-                },
-                {
-                    "title": "Rebuy:",
-                    "description": "Cenę jednego wejścia można zmienić. Po wyłączeniu rebuy wpisujesz same wygrane i przegrane."
-                },
-                {
-                    "title": "Sprawdzanie sumy:",
-                    "description": "Jeśli kwoty się nie zgadzają, aplikacja pokazuje, ile brakuje albo ile jest za dużo."
-                },
-                {
-                    "title": "Dokładne kwoty:",
-                    "description": "Pieniądze są liczone w całych groszach, więc nic nie ginie przy zaokrąglaniu."
-                },
-                {
-                    "title": "Technologia:",
-                    "description": "Kotlin na Androidzie, Swift na iOS, a w przeglądarce czysty HTML, CSS i JavaScript."
-                }
-            ],
+            "features": [],
             "link": "https://pejpero.com/PokerCalculator/",
             "repo": "https://github.com/PejperO/PokerCalculator"
         },
@@ -533,31 +299,10 @@
             "title": "Minecraft Roguelike",
             "img": "/public/assets/projects/minecraft-roguelike.png",
             "overview": [
-                "Lekka gra survivalowa w stylu roguelike, napisana w Pythonie z użyciem Pygame Zero. Gracz eksploruje proceduralnie generowany świat zbudowany z kafelków, walczy o przetrwanie z przeciwnikami inspirowanymi Minecraftem i zdobywa punkty za każdą sekundę spędzoną przy życiu.",
-                "Cała gra — renderowanie, generowanie świata, logika gracza i przeciwników, interfejs oraz stany gry — mieści się w jednym pliku main.py, bez silnika gry i dodatkowych frameworków."
+                "Survival w stylu roguelike, napisany w Pythonie z Pygame Zero. Świat z kafelków powstaje od nowa w każdej grze, przeciwnicy w stylu creeperów gonią gracza, a punkty lecą za każdą sekundę przy życiu.",
+                "Cała gra mieści się w jednym pliku main.py."
             ],
-            "features": [
-                {
-                    "title": "Proceduralny świat:",
-                    "description": "Mapa jest generowana od nowa przy każdej rozgrywce — trawa, kamień, woda i drzewa, z gwarantowanym bezpiecznym miejscem startu."
-                },
-                {
-                    "title": "Ruch po siatce:",
-                    "description": "Klasyczne dla roguelike przemieszczanie się kafelek po kafelku, obsługiwane klawiszami WSAD lub strzałkami."
-                },
-                {
-                    "title": "Sztuczna inteligencja przeciwników:",
-                    "description": "Przeciwnicy w stylu creeperów podążają za graczem, omijają zablokowane pola i zadają obrażenia przy kontakcie."
-                },
-                {
-                    "title": "Życie i punktacja:",
-                    "description": "Trzy punkty życia z chwilową nietykalnością po otrzymaniu obrażeń oraz wynik rosnący wraz z czasem przetrwania."
-                },
-                {
-                    "title": "Stany gry i dźwięk:",
-                    "description": "Menu z przełącznikiem muzyki, właściwa rozgrywka i ekran śmierci z możliwością restartu, wsparte bezpiecznym odtwarzaniem dźwięku."
-                }
-            ],
+            "features": [],
             "link": "https://github.com/PejperO/Minecraft-Roguelike"
         },
         {
@@ -574,60 +319,18 @@
             "subtitle": "",
             "img": "/public/assets/projects/portfolio.png",
             "overview": [
-              "Nowoczesna strona portfolio, która prezentuje moje projekty, umiejętności i dane kontaktowe w przejrzysty i estetyczny sposób.",
-              "Strona jest szybka, responsywna i dostępna zarówno po polsku, jak i po angielsku. Działa płynnie na komputerach i telefonach, dopasowując się do ekranu i motywu systemowego (ciemny/jasny)."
+                "Strona, na której właśnie jesteś: moje projekty, umiejętności i kontakt, po polsku i po angielsku.",
+                "TypeScript i ft_react, mała biblioteka w stylu Reacta. Tło, które reaguje na mysz, to particles.js."
             ],
-            "features": [
-                {
-                    "title": "Pełna responsywność:",
-                    "description": "Strona świetnie wygląda i działa na wszystkich urządzeniach — od telefonów po duże monitory."
-                },
-                {
-                    "title": "Zmiana języka:",
-                    "description": "Możesz jednym kliknięciem przełączyć język między polskim a angielskim."
-                },
-                {
-                    "title": "Płynne przejścia i animacje:",
-                    "description": "Delikatne animacje i przejścia sprawiają, że poruszanie się po stronie jest przyjemne."
-                },
-                {
-                    "title": "Interaktywny wygląd:",
-                    "description": "Strona reaguje na ruchy kursora i motyw systemu, co nadaje jej dynamicznego charakteru."
-                },
-                {
-                    "title": "Szybkie wczytywanie:",
-                    "description": "Strona ładuje się błyskawicznie i działa bez opóźnień."
-                }
-            ],
+            "features": [],
             "link": "https://github.com/PejperO/PejperO.github.io"
         },
         {
             "title": "Pizzeria Manager",
             "overview": [
-                "Kompleksowy system do zarządzania pizzerią, obejmujący zarządzanie menu, śledzenie składników, planowanie pracy personelu, zamówienia klientów i śledzenie zamówień w czasie rzeczywistym."
+                "System do zarządzania pizzerią: menu, składniki, grafik pracowników, zamówienia klientów i śledzenie ich w czasie rzeczywistym."
             ],
-            "features": [
-                {
-                    "title": "Zarządzanie menu:",
-                    "description": "Twórz, aktualizuj i organizuj pozycje menu restauracji."
-                },
-                {
-                    "title": "Zarządzanie składnikami:",
-                    "description": "Śledź dostępne składniki i poziomy zapasów."
-                },
-                {
-                    "title": "Zarządzanie pracownikami:",
-                    "description": "Zarządzaj harmonogramami, rolami i obowiązkami pracowników."
-                },
-                {
-                    "title": "Zarządzanie klientami:",
-                    "description": "Rejestruj zamówienia i preferencje klientów w celu zapewnienia spersonalizowanej obsługi."
-                },
-                {
-                    "title": "Śledzenie zamówień:",
-                    "description": "Śledź status zamówień w czasie rzeczywistym od początku do dostawy."
-                }
-            ],
+            "features": [],
             "link": "https://github.com/PejperO/PizzeriaManager",
             "img": "/public/assets/projects/pizzeria.png"
         },
